@@ -61,5 +61,12 @@ The azimuth classes are:
   * 6: Southwest
   * 7: West
 
+**Census tract variables**
+
+To further investigate the socio-demographic characteristics associated with the census tracts in this study, we selected several variables from the *American Community Survey (ACS) 5-Year-Estimates* (over 3 time periods of 2010-2014, 2015-2019, and 2020-2024), including total population, age groups, race and ethnicity (White, Black, Asian, and Hispanic populations), and median household income. The raw data are available at https://www.socialexplorer.com/.
+
 ## Figures
 
+Figure 1-5: plotted using `./code/R1_04_plot_figures.ipynb`
+
+Figure S1-S7: plotted using `./code/R1_03_check_CA_data.ipynb`
