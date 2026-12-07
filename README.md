@@ -60,3 +60,6 @@ The azimuth classes are:
   * 5: South
   * 6: Southwest
   * 7: West
+
+## Figures
+
