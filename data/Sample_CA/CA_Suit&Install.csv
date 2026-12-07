@@ -1,0 +1,1348 @@
+"GEOID","COUNTYNAME","STATENAME","STATEABBR","STATEFIPS","COUNTYFIPS","FIPS","locale","suit_bld","suit_area","state","pv_count"
+"95641","Sacramento County","California","CA","06","067","06067","Rural Fringe",361.0,19435.224681421856,"CA",93
+"95919","Yuba County","California","CA","06","115","06115","Suburb Small",116.0,6243.742454728371,"CA",40
+"95920","Glenn County","California","CA","06","021","06021","Rural Fringe",80.0,4226.720321931591,"CA",16
+"95957","Sutter County","California","CA","06","101","06101","Town Fringe",402.0,21659.738430583508,"CA",55
+"95973","Butte County","California","CA","06","007","06007","Rural Fringe",9211.0,497771.0798122065,"CA",6013
+"96051","Shasta County","California","CA","06","089","06089","Suburb Midsize",768.0,41398.79275653925,"CA",50
+"90040","Los Angeles County","California","CA","06","037","06037","City Small",2693.0,112383.91999999998,"CA",148
+"90056","Los Angeles County","California","CA","06","037","06037","Suburb Large",2798.0,241720.36,"CA",487
+"90278","Los Angeles County","California","CA","06","037","06037","Suburb Large",11267.0,567981.6799999999,"CA",1157
+"90650","Los Angeles County","California","CA","06","037","06037","Suburb Large",22818.0,1234493.8399999999,"CA",2558
+"90815","Los Angeles County","California","CA","06","037","06037","City Large",13140.0,843378.6599999999,"CA",2228
+"91301","Los Angeles County","California","CA","06","037","06037","Suburb Midsize",7007.0,378361.36820925557,"CA",1943
+"91352","Los Angeles County","California","CA","06","037","06037","City Large",11257.0,567563.21,"CA",5
+"95648","Placer County","California","CA","06","061","06061","Town Fringe",19169.0,1035681.6431924878,"CA",14581
+"95818","Sacramento County","California","CA","06","067","06067","City Large",8029.0,123690.6,"CA",1
+"95822","Sacramento County","California","CA","06","067","06067","City Large",14692.0,549328.26,"CA",1
+"95914","Butte County","California","CA","06","007","06007","Suburb Small",1.0,0.0,"CA",102
+"95953","Sutter County","California","CA","06","101","06101","Town Fringe",3269.0,176505.15761234073,"CA",1477
+"96003","Shasta County","California","CA","06","089","06089","Suburb Midsize",10871.0,587352.9040912137,"CA",1277
+"96059","Tehama County","California","CA","06","103","06103","Town Fringe",205.0,10880.811535881961,"CA",42
+"93246","Kings County","California","CA","06","031","06031","Rural Fringe",301.0,16197.793427230055,"CA",3
+"91708","San Bernardino County","California","CA","06","071","06071","Suburb Large",1837.0,99226.95506371562,"CA",3206
+"91731","Los Angeles County","California","CA","06","037","06037","Suburb Large",5834.0,252871.69,"CA",357
+"91739","San Bernardino County","California","CA","06","071","06071","Suburb Large",9126.0,493153.46076458745,"CA",3770
+"91754","Los Angeles County","California","CA","06","037","06037","City Small",8930.0,530778.39,"CA",816
+"91791","Los Angeles County","California","CA","06","037","06037","Suburb Large",8832.0,646327.42,"CA",2001
+"91913","San Diego County","California","CA","06","073","06073","City Large",7374.0,398466.780684105,"CA",7423
+"92008","San Diego County","California","CA","06","073","06073","City Small",7795.0,421144.52716297784,"CA",2855
+"92126","San Diego County","California","CA","06","073","06073","City Large",13801.0,745874.8222669349,"CA",7071
+"92257","Imperial County","California","CA","06","025","06025","Town Fringe",296.0,15994.936284372901,"CA",5
+"92501","Riverside County","California","CA","06","065","06065","City Large",5927.0,221023.16000000003,"CA",177
+"92505","Riverside County","California","CA","06","065","06065","City Large",11849.0,627399.58,"CA",10
+"92630","Orange County","California","CA","06","059","06059","Suburb Large",14102.0,864300.03,"CA",4669
+"92656","Orange County","California","CA","06","059","06059","Suburb Large",9321.0,503440.9725016769,"CA",1582
+"92692","Orange County","California","CA","06","059","06059","Suburb Large",13616.0,806389.93,"CA",3478
+"92802","Orange County","California","CA","06","059","06059","Suburb Large",6512.0,520724.46,"CA",6
+"92886","Orange County","California","CA","06","059","06059","Suburb Large",13890.0,1146934.74,"CA",4157
+"93110","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",3015.0,162749.09456740448,"CA",820
+"93291","Tulare County","California","CA","06","107","06107","City Midsize",13355.0,721720.5499664653,"CA",8300
+"93442","San Luis Obispo County","California","CA","06","079","06079","City Small",5116.0,276325.8685446011,"CA",620
+"93532","Los Angeles County","California","CA","06","037","06037","Town Fringe",1042.0,56173.31991951708,"CA",140
+"93614","Madera County","California","CA","06","039","06039","Rural Fringe",3379.0,182603.9369550638,"CA",1919
+"93644","Madera County","California","CA","06","039","06039","Rural Fringe",2138.0,115444.19852448025,"CA",852
+"93646","Tulare County","California","CA","06","107","06107","Town Fringe",1470.0,79376.747149564,"CA",524
+"93647","Tulare County","California","CA","06","107","06107","Town Fringe",1743.0,94136.91482226699,"CA",482
+"93660","Fresno County","California","CA","06","019","06019","Rural Fringe",209.0,11252.260228034876,"CA",256
+"93662","Fresno County","California","CA","06","019","06019","Town Fringe",7705.0,416237.4379611001,"CA",2488
+"94002","San Mateo County","California","CA","06","081","06081","Town Fringe",6335.0,342288.82629107975,"CA",1658
+"94402","San Mateo County","California","CA","06","081","06081","Town Fringe",6288.0,339606.2508383634,"CA",1253
+"94521","Contra Costa County","California","CA","06","013","06013","Suburb Large",12231.0,660958.7860496312,"CA",3433
+"94535","Solano County","California","CA","06","095","06095","Rural Fringe",641.0,34513.5814889336,"CA",123
+"94545","Alameda County","California","CA","06","001","06001","City Midsize",5856.0,316412.0925553322,"CA",1550
+"94612","Alameda County","California","CA","06","001","06001","City Large",552.0,29890.871898054975,"CA",47
+"94710","Alameda County","California","CA","06","001","06001","City Midsize",1867.0,100877.16297786722,"CA",355
+"94901","Marin County","California","CA","06","041","06041","Suburb Midsize",8096.0,437496.5526492287,"CA",2344
+"95019","Santa Cruz County","California","CA","06","087","06087","City Small",1060.0,57335.83501006031,"CA",169
+"95073","Santa Cruz County","California","CA","06","087","06087","City Small",2314.0,125036.06975184436,"CA",890
+"95118","Santa Clara County","California","CA","06","085","06085","City Large",8477.0,457906.70690811536,"CA",2398
+"95128","Santa Clara County","California","CA","06","085","06085","City Large",7362.0,397718.79275653884,"CA",1409
+"95336","San Joaquin County","California","CA","06","077","06077","Suburb Small",11702.0,632230.8853118715,"CA",6079
+"95404","Sonoma County","California","CA","06","097","06097","Town Fringe",14336.0,774646.713615023,"CA",3757
+"95437","Mendocino County","California","CA","06","045","06045","Town Fringe",3704.0,200075.39906103275,"CA",792
+"95528","Humboldt County","California","CA","06","023","06023","Rural Fringe",171.0,9249.597585513082,"CA",32
+"95542","Humboldt County","California","CA","06","023","06023","Rural Fringe",1550.0,83801.23407109328,"CA",43
+"95619","El Dorado County","California","CA","06","017","06017","Rural Fringe",369.0,19850.207914151564,"CA",403
+"95685","Amador County","California","CA","06","005","06005","Town Fringe",1502.0,81157.10261569414,"CA",586
+"95726","El Dorado County","California","CA","06","017","06017","Rural Fringe",4249.0,229571.1938296446,"CA",337
+"95942","Butte County","California","CA","06","007","06007","Town Fringe",1081.0,58416.82763246145,"CA",140
+"95948","Butte County","California","CA","06","007","06007","Town Fringe",3162.0,170850.0804828972,"CA",519
+"96065","Shasta County","California","CA","06","089","06089","Suburb Midsize",324.0,17360.764587525155,"CA",9
+"96088","Shasta County","California","CA","06","089","06089","Town Fringe",1325.0,71439.71830985913,"CA",199
+"90001","Los Angeles County","California","CA","06","037","06037","City Large",10787.0,502455.52999999997,"CA",205
+"90002","Los Angeles County","California","CA","06","037","06037","City Large",9946.0,455068.73,"CA",178
+"90242","Los Angeles County","California","CA","06","037","06037","Suburb Large",8986.0,452528.67999999993,"CA",886
+"90248","Los Angeles County","California","CA","06","037","06037","City Large",3531.0,209927.17,"CA",247
+"90262","Los Angeles County","California","CA","06","037","06037","Suburb Large",12382.0,484738.33,"CA",916
+"90605","Los Angeles County","California","CA","06","037","06037","Suburb Large",10454.0,570025.88,"CA",1232
+"90807","Los Angeles County","California","CA","06","037","06037","City Large",9268.0,512955.47,"CA",1391
+"91001","Los Angeles County","California","CA","06","037","06037","Suburb Large",12699.0,686092.6224010733,"CA",2055
+"91030","Los Angeles County","California","CA","06","037","06037","Suburb Large",6942.0,300787.86,"CA",973
+"91311","Los Angeles County","California","CA","06","037","06037","City Large",9050.0,488830.4024144867,"CA",480
+"91320","Ventura County","California","CA","06","111","06111","City Midsize",11385.0,615231.8443997313,"CA",3529
+"91384","Los Angeles County","California","CA","06","037","06037","Town Fringe",6278.0,339143.0985915492,"CA",2516
+"91711","Los Angeles County","California","CA","06","037","06037","Suburb Large",9243.0,499474.54728370236,"CA",2491
+"91765","Los Angeles County","California","CA","06","037","06037","Suburb Large",12215.0,784057.03,"CA",2564
+"91905","San Diego County","California","CA","06","073","06073","Rural Fringe",345.0,18528.37022132797,"CA",212
+"92036","San Diego County","California","CA","06","073","06073","Rural Fringe",1985.0,107289.49698189145,"CA",596
+"92061","San Diego County","California","CA","06","073","06073","Rural Fringe",1148.0,61948.819584171644,"CA",471
+"92124","San Diego County","California","CA","06","073","06073","City Large",4185.0,226261.05298457423,"CA",2427
+"92211","Riverside County","California","CA","06","065","06065","Suburb Large",12291.0,664205.9423205899,"CA",3901
+"92270","Riverside County","California","CA","06","065","06065","Suburb Large",8180.0,441940.48960429267,"CA",5582
+"92315","San Bernardino County","California","CA","06","071","06071","Town Fringe",3675.0,198647.04225352113,"CA",1
+"92337","San Bernardino County","California","CA","06","071","06071","Suburb Large",9752.0,527044.5674044264,"CA",2145
+"92372","San Bernardino County","California","CA","06","071","06071","Rural Fringe",875.0,47323.890006706904,"CA",480
+"92561","Riverside County","California","CA","06","065","06065","City Small",2454.0,132664.6344735077,"CA",18
+"92620","Orange County","California","CA","06","059","06059","City Midsize",9066.0,495680.42,"CA",3004
+"92805","Orange County","California","CA","06","059","06059","Suburb Large",11092.0,666175.1499999999,"CA",1
+"92832","Orange County","California","CA","06","059","06059","Suburb Large",4793.0,259143.42052313886,"CA",680
+"93109","Santa Barbara County","California","CA","06","083","06083","Suburb Small",3220.0,173894.83568075125,"CA",820
+"93251","Kern County","California","CA","06","029","06029","Suburb Small",35.0,1886.874580818242,"CA",6
+"93263","Kern County","California","CA","06","029","06029","Town Fringe",4447.0,240041.6566063045,"CA",3831
+"93445","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",1482.0,79960.77800134133,"CA",313
+"93454","Santa Barbara County","California","CA","06","083","06083","Town Fringe",11082.0,598846.0093896703,"CA",1626
+"93541","Mono County","California","CA","06","051","06051","City Large",108.0,5554.104627766605,"CA",29
+"93546","Mono County","California","CA","06","051","06051","Rural Fringe",2875.0,155438.71898054998,"CA",175
+"93648","Fresno County","California","CA","06","019","06019","Town Fringe",2357.0,127434.26559356142,"CA",867
+"93901","Monterey County","California","CA","06","053","06053","Town Fringe",5596.0,302433.72233400407,"CA",827
+"93933","Monterey County","California","CA","06","053","06053","Suburb Midsize",3360.0,181431.69684775325,"CA",1740
+"94087","Santa Clara County","California","CA","06","085","06085","City Midsize",12340.0,666749.101274313,"CA",3434
+"94115","San Francisco County","California","CA","06","075","06075","City Large",1987.0,107284.86250838365,"CA",364
+"94519","Contra Costa County","California","CA","06","013","06013","Suburb Large",5958.0,321989.82562038896,"CA",1539
+"94563","Contra Costa County","California","CA","06","013","06013","Suburb Large",5101.0,275587.6056338029,"CA",2513
+"94606","Alameda County","California","CA","06","001","06001","City Large",4557.0,246169.15492957755,"CA",419
+"95017","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",399.0,21606.478873239434,"CA",45
+"95023","San Benito County","California","CA","06","069","06069","Rural Fringe",11267.0,608939.9329309191,"CA",5705
+"95076","Santa Cruz County","California","CA","06","087","06087","City Small",17638.0,953192.5217974507,"CA",3221
+"95203","San Joaquin County","California","CA","06","077","06077","City Large",5277.0,161444.36999999997,"CA",721
+"95306","Mariposa County","California","CA","06","043","06043","Rural Fringe",424.0,22779.1750503018,"CA",145
+"95374","Merced County","California","CA","06","047","06047","Rural Fringe",838.0,45263.78940308516,"CA",34
+"95405","Sonoma County","California","CA","06","097","06097","Town Fringe",4115.0,222265.90878604975,"CA",1589
+"95429","Mendocino County","California","CA","06","045","06045","Rural Fringe",5.0,135.2380952380952,"CA",2
+"95519","Humboldt County","California","CA","06","023","06023","Town Fringe",4606.0,248837.37089201875,"CA",907
+"95550","Humboldt County","California","CA","06","023","06023","Rural Fringe",595.0,32201.998658618373,"CA",3
+"95694","Yolo County","California","CA","06","113","06113","Town Fringe",1823.0,98469.69818913484,"CA",1609
+"95966","Butte County","California","CA","06","007","06007","Suburb Small",7415.0,400662.1193829645,"CA",3255
+"95991","Sutter County","California","CA","06","101","06101","City Small",10500.0,567271.1200536547,"CA",3751
+"96013","Shasta County","California","CA","06","089","06089","Town Fringe",974.0,52727.94097920858,"CA",84
+"90210","Los Angeles County","California","CA","06","037","06037","City Large",6880.0,447361.36,"CA",358
+"90501","Los Angeles County","California","CA","06","037","06037","City Midsize",9753.0,551267.83,"CA",541
+"90631","Los Angeles County","California","CA","06","037","06037","Suburb Large",16605.0,1181754.25,"CA",2852
+"90802","Los Angeles County","California","CA","06","037","06037","City Large",3151.0,218255.52999999997,"CA",115
+"91007","Los Angeles County","California","CA","06","037","06037","City Small",8210.0,514051.42000000004,"CA",1178
+"91302","Los Angeles County","California","CA","06","037","06037","Suburb Midsize",6755.0,365034.191817572,"CA",1606
+"91354","Los Angeles County","California","CA","06","037","06037","Town Fringe",4954.0,267626.0362173038,"CA",4076
+"91360","Ventura County","California","CA","06","111","06111","City Midsize",10705.0,578344.6076458752,"CA",3200
+"90047","Los Angeles County","California","CA","06","037","06037","City Large",14916.0,731171.15,"CA",350
+"90063","Los Angeles County","California","CA","06","037","06037","City Large",10627.0,418176.42000000004,"CA",335
+"90066","Los Angeles County","California","CA","06","037","06037","City Large",13314.0,599691.4999999999,"CA",119
+"90220","Los Angeles County","California","CA","06","037","06037","City Small",12206.0,648390.61,"CA",695
+"90232","Los Angeles County","California","CA","06","037","06037","Suburb Large",4234.0,196575.43000000002,"CA",561
+"90602","Los Angeles County","California","CA","06","037","06037","Suburb Large",4489.0,242468.57142857145,"CA",913
+"90630","Orange County","California","CA","06","059","06059","Suburb Large",12330.0,917191.38,"CA",2455
+"90806","Los Angeles County","California","CA","06","037","06037","City Large",8614.0,413272.27999999997,"CA",819
+"91331","Los Angeles County","California","CA","06","037","06037","City Large",19187.0,984330.52,"CA",1
+"91702","Los Angeles County","California","CA","06","037","06037","Suburb Large",10152.0,548544.9832327293,"CA",304
+"91730","San Bernardino County","California","CA","06","071","06071","Suburb Large",12200.0,659188.1556002682,"CA",2447
+"91901","San Diego County","California","CA","06","073","06073","Rural Fringe",4639.0,250497.3038229376,"CA",3386
+"92010","San Diego County","California","CA","06","073","06073","City Small",3740.0,202097.05566733735,"CA",1893
+"92230","Riverside County","California","CA","06","065","06065","Suburb Large",48.0,2282.8638497652582,"CA",113
+"92256","San Bernardino County","California","CA","06","071","06071","Rural Fringe",1946.0,104853.31321260896,"CA",387
+"92543","Riverside County","California","CA","06","065","06065","City Small",8144.0,439972.0925553322,"CA",2604
+"92549","Riverside County","California","CA","06","065","06065","City Small",236.0,12521.29443326627,"CA",192
+"92646","Orange County","California","CA","06","059","06059","City Midsize",16502.0,1233239.82,"CA",3009
+"91709","San Bernardino County","California","CA","06","071","06071","Suburb Large",19302.0,1042957.753185781,"CA",4834
+"91723","Los Angeles County","California","CA","06","037","06037","Suburb Large",4450.0,289664.70000000007,"CA",818
+"91732","Los Angeles County","California","CA","06","037","06037","Suburb Large",12512.0,512648.45,"CA",756
+"91745","Los Angeles County","California","CA","06","037","06037","Suburb Large",15205.0,985821.93,"CA",2379
+"91789","Los Angeles County","California","CA","06","037","06037","Suburb Large",12316.0,790418.7400000001,"CA",2800
+"92014","San Diego County","California","CA","06","073","06073","City Large",5856.0,316354.1985244802,"CA",1870
+"92059","San Diego County","California","CA","06","073","06073","City Small",290.0,15681.381623071757,"CA",191
+"92067","San Diego County","California","CA","06","073","06073","City Large",153.0,8313.56807511737,"CA",2281
+"92115","San Diego County","California","CA","06","073","06073","City Large",11248.0,607859.3963782694,"CA",3696
+"92131","San Diego County","California","CA","06","073","06073","City Large",8062.0,435508.7055667334,"CA",5682
+"92262","Riverside County","California","CA","06","065","06065","Suburb Large",10444.0,564231.4553990611,"CA",5832
+"92301","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",8418.0,454823.5077129443,"CA",3058
+"92356","San Bernardino County","California","CA","06","071","06071","Rural Fringe",4034.0,217909.04091213946,"CA",439
+"92399","San Bernardino County","California","CA","06","071","06071","Suburb Large",15039.0,812624.6680080483,"CA",4794
+"92591","Riverside County","California","CA","06","065","06065","City Small",11717.0,633027.0422535208,"CA",5481
+"92627","Orange County","California","CA","06","059","06059","City Midsize",14071.0,829989.19,"CA",1195
+"92706","Orange County","California","CA","06","059","06059","City Large",7082.0,440639.8,"CA",1056
+"92870","Orange County","California","CA","06","059","06059","Suburb Large",12628.0,899329.2700000001,"CA",3144
+"93022","Ventura County","California","CA","06","111","06111","City Midsize",1272.0,68636.2642521797,"CA",441
+"93066","Ventura County","California","CA","06","111","06111","Town Fringe",1070.0,57760.54325955737,"CA",234
+"93266","Kings County","California","CA","06","031","06031","Town Fringe",351.0,18947.987927565395,"CA",84
+"93271","Tulare County","California","CA","06","107","06107","Town Fringe",1154.0,62204.48021462103,"CA",243
+"92651","Orange County","California","CA","06","059","06059","Suburb Large",9329.0,503870.31522468146,"CA",1170
+"92657","Orange County","California","CA","06","059","06059","City Midsize",3007.0,163491.88,"CA",387
+"92672","San Diego County","California","CA","06","073","06073","Suburb Large",8379.0,452686.06304493645,"CA",2413
+"92683","Orange County","California","CA","06","059","06059","Suburb Large",21030.0,1640421.3599999999,"CA",3037
+"93015","Ventura County","California","CA","06","111","06111","Town Fringe",3695.0,199694.22535211273,"CA",1463
+"93023","Ventura County","California","CA","06","111","06111","Suburb Large",6622.0,357517.2367538565,"CA",1826
+"93203","Kern County","California","CA","06","029","06029","Town Fringe",4346.0,234772.387659289,"CA",1191
+"93243","Kern County","California","CA","06","029","06029","Rural Fringe",1200.0,64862.97116029512,"CA",48
+"93420","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",7918.0,427759.7183098592,"CA",3607
+"93465","San Luis Obispo County","California","CA","06","079","06079","Suburb Small",2036.0,109904.90945674048,"CA",1560
+"93535","Los Angeles County","California","CA","06","037","06037","Town Fringe",18381.0,993385.2649228708,"CA",6088
+"93536","Los Angeles County","California","CA","06","037","06037","Town Fringe",20604.0,1113292.3943661964,"CA",9001
+"93601","Madera County","California","CA","06","039","06039","Rural Fringe",69.0,3537.082494969822,"CA",195
+"93637","Madera County","California","CA","06","039","06039","City Small",11048.0,596863.2528504363,"CA",4112
+"93668","Fresno County","California","CA","06","019","06019","Rural Fringe",165.0,8757.72635814891,"CA",48
+"93728","Fresno County","California","CA","06","019","06019","City Large",6438.0,214765.86,"CA",792
+"94109","San Francisco County","California","CA","06","075","06075","City Large",1208.0,65027.38430583496,"CA",209
+"94403","San Mateo County","California","CA","06","081","06081","Town Fringe",9367.0,506070.2883970489,"CA",1937
+"94530","Contra Costa County","California","CA","06","013","06013","Suburb Large",8220.0,444135.82830315235,"CA",1703
+"94541","Alameda County","California","CA","06","001","06001","City Midsize",11614.0,627535.9221998659,"CA",1848
+"94555","Alameda County","California","CA","06","001","06001","City Midsize",7230.0,390765.9624413147,"CA",1777
+"94587","Alameda County","California","CA","06","001","06001","Suburb Large",14487.0,782704.6210596918,"CA",2994
+"93314","Kern County","California","CA","06","029","06029","Rural Fringe",9932.0,536579.000670691,"CA",8671
+"93460","Santa Barbara County","California","CA","06","083","06083","Rural Fringe",1455.0,78508.33668678743,"CA",647
+"93461","San Luis Obispo County","California","CA","06","079","06079","Rural Fringe",1027.0,55435.05700871903,"CA",198
+"93517","Mono County","California","CA","06","051","06051","City Large",358.0,19280.99262240107,"CA",21
+"93527","Inyo County","California","CA","06","027","06027","Rural Fringe",2384.0,128920.06036217303,"CA",240
+"93555","Kern County","California","CA","06","029","06029","Town Fringe",9259.0,500429.5707578807,"CA",4201
+"93635","Merced County","California","CA","06","047","06047","Town Fringe",11620.0,627859.2018779332,"CA",5431
+"93657","Fresno County","California","CA","06","019","06019","Town Fringe",10723.0,579454.3192488257,"CA",4072
+"94020","San Mateo County","California","CA","06","081","06081","Rural Fringe",216.0,11575.539906103279,"CA",110
+"94028","San Mateo County","California","CA","06","081","06081","Rural Fringe",1415.0,76385.25150905436,"CA",1001
+"94080","San Mateo County","California","CA","06","081","06081","City Small",13598.0,734786.975184439,"CA",1475
+"94110","San Francisco County","California","CA","06","075","06075","City Large",7019.0,379176.51911468816,"CA",1546
+"94517","Contra Costa County","California","CA","06","013","06013","Suburb Large",3343.0,180601.7303822939,"CA",1419
+"94539","Alameda County","California","CA","06","001","06001","City Midsize",13020.0,703337.5989268943,"CA",4641
+"94586","Alameda County","California","CA","06","001","06001","Rural Fringe",1671.0,90262.19315895381,"CA",109
+"94599","Napa County","California","CA","06","055","06055","City Small",788.0,42503.86988598262,"CA",126
+"94930","Marin County","California","CA","06","041","06041","Suburb Midsize",3133.0,169243.40710932264,"CA",571
+"95006","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",3142.0,169595.86183769268,"CA",506
+"95062","Santa Cruz County","California","CA","06","087","06087","Suburb Midsize",9338.0,504511.7840375585,"CA",2014
+"95122","Santa Clara County","California","CA","06","085","06085","City Large",8620.0,465670.0536552644,"CA",1721
+"95138","Santa Clara County","California","CA","06","085","06085","Suburb Small",4762.0,257396.87458081834,"CA",1872
+"95245","Calaveras County","California","CA","06","009","06009","Rural Fringe",802.0,43266.21730382296,"CA",153
+"95330","San Joaquin County","California","CA","06","077","06077","Suburb Small",4774.0,257980.90543259564,"CA",3904
+"94588","Alameda County","California","CA","06","001","06001","City Small",7656.0,413622.025486251,"CA",2719
+"94590","Solano County","California","CA","06","095","06095","City Midsize",9136.0,493621.7035546617,"CA",1140
+"94592","Solano County","California","CA","06","095","06095","City Midsize",533.0,28892.313883299797,"CA",1
+"94598","Contra Costa County","California","CA","06","013","06013","Suburb Large",9556.0,516255.9154929577,"CA",2849
+"94705","Alameda County","California","CA","06","001","06001","City Large",2723.0,146966.28437290416,"CA",1121
+"95003","Santa Cruz County","California","CA","06","087","06087","City Small",7826.0,422732.20657276973,"CA",1982
+"95035","Santa Clara County","California","CA","06","085","06085","City Small",13217.0,714227.6794097922,"CA",3410
+"95212","San Joaquin County","California","CA","06","077","06077","Suburb Small",5213.0,281753.547954393,"CA",3578
+"95231","San Joaquin County","California","CA","06","077","06077","Suburb Small",1612.0,70065.65,"CA",162
+"95311","Mariposa County","California","CA","06","043","06043","Rural Fringe",822.0,44245.78135479546,"CA",130
+"95334","Merced County","California","CA","06","047","06047","Rural Fringe",3438.0,185706.58618376934,"CA",505
+"95340","Merced County","California","CA","06","047","06047","Rural Fringe",9386.0,507252.25352112675,"CA",3219
+"95417","Mendocino County","California","CA","06","045","06045","Rural Fringe",34.0,1679.3829644533882,"CA",3
+"95465","Sonoma County","California","CA","06","097","06097","Rural Fringe",1190.0,64202.05231388328,"CA",171
+"95469","Lake County","California","CA","06","033","06033","Rural Fringe",1261.0,68143.93695506372,"CA",75
+"95562","Humboldt County","California","CA","06","023","06023","Rural Fringe",381.0,20660.72434607646,"CA",54
+"95670","Sacramento County","California","CA","06","067","06067","City Small",12519.0,676485.9356136827,"CA",1
+"95687","Solano County","California","CA","06","095","06095","Suburb Small",15597.0,842790.650570087,"CA",8803
+"95703","Placer County","California","CA","06","061","06061","Rural Fringe",153.0,8221.864520456063,"CA",194
+"95742","Sacramento County","California","CA","06","067","06067","City Small",4813.0,260180.87860496307,"CA",2
+"95762","El Dorado County","California","CA","06","017","06017","Rural Fringe",11355.0,613658.9805499663,"CA",12316
+"95922","Yuba County","California","CA","06","115","06115","Rural Fringe",442.0,23797.183098591566,"CA",20
+"95943","Glenn County","California","CA","06","021","06021","Town Fringe",572.0,31034.39302481556,"CA",105
+"95341","Merced County","California","CA","06","047","06047","Town Fringe",7150.0,386273.85647216643,"CA",951
+"95401","Sonoma County","California","CA","06","097","06097","Suburb Large",9034.0,488270.45606975193,"CA",1828
+"95407","Sonoma County","California","CA","06","097","06097","Suburb Large",8398.0,453641.5425888666,"CA",1696
+"95454","Mendocino County","California","CA","06","045","06045","Rural Fringe",564.0,30441.0932260228,"CA",46
+"95466","Mendocino County","California","CA","06","045","06045","Rural Fringe",409.0,22098.806170355474,"CA",67
+"95526","Humboldt County","California","CA","06","023","06023","Rural Fringe",645.0,34754.88262910799,"CA",8
+"95570","Humboldt County","California","CA","06","023","06023","Rural Fringe",865.0,46658.33668678743,"CA",207
+"95632","Sacramento County","California","CA","06","067","06067","Suburb Large",8986.0,485433.6485580147,"CA",87
+"95663","Placer County","California","CA","06","061","06061","Town Fringe",797.0,43053.63514419853,"CA",539
+"95684","El Dorado County","California","CA","06","017","06017","Town Fringe",1808.0,97533.66867873914,"CA",362
+"95713","Placer County","California","CA","06","061","06061","Rural Fringe",2681.0,144896.0026827633,"CA",838
+"95816","Sacramento County","California","CA","06","067","06067","City Large",4928.0,90414.53,"CA",1
+"95955","Colusa County","California","CA","06","011","06011","Rural Fringe",41.0,1988.3031522468143,"CA",94
+"95969","Butte County","California","CA","06","007","06007","Town Fringe",6929.0,374317.59892689466,"CA",2711
+"95975","Nevada County","California","CA","06","057","06057","Suburb Small",631.0,34243.10529845741,"CA",237
+"95982","Sutter County","California","CA","06","101","06101","Town Fringe",368.0,19782.588866532536,"CA",515
+"96002","Shasta County","California","CA","06","089","06089","Suburb Midsize",8676.0,468883.4004024145,"CA",540
+"93737","Fresno County","California","CA","06","019","06019","Suburb Large",1827.0,98696.18376928238,"CA",1420
+"96001","Shasta County","California","CA","06","089","06089","Suburb Midsize",10064.0,543739.3226022803,"CA",720
+"96071","Shasta County","California","CA","06","089","06089","Town Fringe",533.0,28945.11737089203,"CA",3
+"94018","San Mateo County","California","CA","06","081","06081","Town Fringe",359.0,19314.8021462106,"CA",392
+"90022","Los Angeles County","California","CA","06","037","06037","City Large",13631.0,543852.49,"CA",404
+"90023","Los Angeles County","California","CA","06","037","06037","City Large",8173.0,349000.52,"CA",77
+"90025","Los Angeles County","California","CA","06","037","06037","City Large",4497.0,312141.16,"CA",30
+"90044","Los Angeles County","California","CA","06","037","06037","City Large",18082.0,900143.6099999999,"CA",211
+"90222","Los Angeles County","California","CA","06","037","06037","City Small",7033.0,295823.0,"CA",457
+"90280","Los Angeles County","California","CA","06","037","06037","City Large",20202.0,845346.71,"CA",884
+"90601","Los Angeles County","California","CA","06","037","06037","Suburb Large",8911.0,484453.88999999996,"CA",1019
+"90723","Los Angeles County","California","CA","06","037","06037","City Small",9270.0,470577.27,"CA",494
+"91361","Ventura County","California","CA","06","111","06111","City Midsize",4789.0,258767.33735747822,"CA",1223
+"91740","Los Angeles County","California","CA","06","037","06037","Suburb Large",5629.0,361552.94999999995,"CA",1107
+"91746","Los Angeles County","California","CA","06","037","06037","Suburb Large",7266.0,475594.99,"CA",771
+"91911","San Diego County","California","CA","06","073","06073","City Large",16027.0,865989.4433266262,"CA",5220
+"92004","San Diego County","California","CA","06","073","06073","Rural Fringe",862.0,46441.1200536553,"CA",1066
+"92037","San Diego County","California","CA","06","073","06073","City Large",10569.0,571068.4976525822,"CA",3703
+"92069","San Diego County","California","CA","06","073","06073","City Small",10482.0,566311.0060362166,"CA",5313
+"92105","San Diego County","California","CA","06","073","06073","City Large",10903.0,589104.5405767945,"CA",2625
+"90024","Los Angeles County","California","CA","06","037","06037","City Large",3509.0,191314.29,"CA",2
+"90049","Los Angeles County","California","CA","06","037","06037","City Large",8224.0,538094.84,"CA",3
+"90221","Los Angeles County","California","CA","06","037","06037","City Small",11226.0,489673.14,"CA",636
+"90290","Los Angeles County","California","CA","06","037","06037","City Large",2865.0,154681.46210596923,"CA",529
+"90404","Los Angeles County","California","CA","06","037","06037","City Small",3002.0,183867.71000000002,"CA",153
+"90638","Los Angeles County","California","CA","06","037","06037","Suburb Large",13264.0,884677.37,"CA",2056
+"90670","Los Angeles County","California","CA","06","037","06037","Suburb Large",3698.0,210385.5,"CA",795
+"90732","Los Angeles County","California","CA","06","037","06037","City Large",5780.0,372472.49,"CA",9
+"91008","Los Angeles County","California","CA","06","037","06037","Suburb Large",376.0,19628.5,"CA",113
+"91355","Los Angeles County","California","CA","06","037","06037","Town Fringe",8557.0,462446.98189134814,"CA",1911
+"91701","San Bernardino County","California","CA","06","071","06071","Suburb Large",11120.0,600853.3065057005,"CA",2812
+"91741","Los Angeles County","California","CA","06","037","06037","Suburb Large",8853.0,478437.2837022134,"CA",1920
+"91770","Los Angeles County","California","CA","06","037","06037","City Small",16335.0,784260.9299999999,"CA",1175
+"91917","San Diego County","California","CA","06","073","06073","Rural Fringe",63.0,3179.9932930918853,"CA",79
+"92025","San Diego County","California","CA","06","073","06073","City Large",8458.0,456941.50234741793,"CA",4276
+"92084","San Diego County","California","CA","06","073","06073","Suburb Large",9600.0,518976.93494299124,"CA",5250
+"92241","Riverside County","California","CA","06","065","06065","Suburb Large",2551.0,137865.8283031522,"CA",272
+"92336","San Bernardino County","California","CA","06","071","06071","Suburb Large",21168.0,1143724.218645206,"CA",12654
+"92342","San Bernardino County","California","CA","06","071","06071","Town Fringe",39.0,1896.5995975855121,"CA",1109
+"92411","San Bernardino County","California","CA","06","071","06071","City Midsize",7058.0,300046.25,"CA",980
+"92562","Riverside County","California","CA","06","065","06065","Rural Fringe",15857.0,856995.5063715634,"CA",7709
+"92106","San Diego County","California","CA","06","073","06073","City Large",6694.0,425985.13,"CA",2213
+"92108","San Diego County","California","CA","06","073","06073","City Large",1331.0,80057.39,"CA",419
+"92109","San Diego County","California","CA","06","073","06073","City Large",9156.0,494760.13413816196,"CA",2612
+"92111","San Diego County","California","CA","06","073","06073","City Large",8981.0,485196.9818913482,"CA",3288
+"92114","San Diego County","California","CA","06","073","06073","City Large",16563.0,895103.6083165666,"CA",6472
+"92236","Riverside County","California","CA","06","065","06065","Rural Fringe",7447.0,402167.8202548625,"CA",24
+"92335","San Bernardino County","California","CA","06","071","06071","Suburb Large",17656.0,954162.3608316563,"CA",3932
+"92358","San Bernardino County","California","CA","06","071","06071","Suburb Large",840.0,45350.85848423874,"CA",47
+"92374","San Bernardino County","California","CA","06","071","06071","City Small",11922.0,644192.2334004025,"CA",3621
+"92539","Riverside County","California","CA","06","065","06065","City Small",518.0,27908.115358819585,"CA",2
+"92606","Orange County","California","CA","06","059","06059","City Midsize",3811.0,189170.69,"CA",579
+"92691","Orange County","California","CA","06","059","06059","Suburb Large",13372.0,912276.3499999999,"CA",3666
+"92840","Orange County","California","CA","06","059","06059","Suburb Large",10592.0,848472.86,"CA",1660
+"92867","Orange County","California","CA","06","059","06059","City Midsize",11565.0,915955.6599999999,"CA",2455
+"93013","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",3308.0,178768.11535881954,"CA",519
+"93065","Ventura County","California","CA","06","111","06111","Suburb Midsize",17146.0,926457.1026156931,"CA",6232
+"93225","Ventura County","California","CA","06","111","06111","Rural Fringe",1004.0,54141.93829644535,"CA",249
+"93292","Tulare County","California","CA","06","107","06107","City Midsize",12563.0,678821.1468812877,"CA",5279
+"93401","San Luis Obispo County","California","CA","06","079","06079","City Small",6450.0,348262.54862508405,"CA",3264
+"93436","Santa Barbara County","California","CA","06","083","06083","Suburb Small",11032.0,596095.8148893365,"CA",968
+"93551","Los Angeles County","California","CA","06","037","06037","Rural Fringe",14369.0,776427.0690811531,"CA",6729
+"92587","Riverside County","California","CA","06","065","06065","Suburb Midsize",6358.0,343509.69148222683,"CA",2784
+"92592","Riverside County","California","CA","06","065","06065","City Small",19231.0,1039280.7981220656,"CA",8612
+"92603","Orange County","California","CA","06","059","06059","City Midsize",4402.0,284371.88,"CA",801
+"92618","Orange County","California","CA","06","059","06059","City Midsize",2709.0,139679.22999999998,"CA",7596
+"92653","Orange County","California","CA","06","059","06059","Suburb Large",6269.0,338694.30583500996,"CA",2643
+"92880","Riverside County","California","CA","06","065","06065","Suburb Large",15591.0,842597.518443997,"CA",7849
+"93012","Ventura County","California","CA","06","111","06111","City Midsize",9017.0,487136.6599597583,"CA",2773
+"93212","Kings County","California","CA","06","031","06031","Town Fringe",4300.0,232080.08718980546,"CA",1012
+"93257","Tulare County","California","CA","06","107","06107","City Small",19765.0,1068062.4144869223,"CA",5978
+"93526","Inyo County","California","CA","06","027","06027","Rural Fringe",98.0,5240.093896713614,"CA",3
+"93591","Los Angeles County","California","CA","06","037","06037","Rural Fringe",2806.0,151482.47484909464,"CA",540
+"93619","Fresno County","California","CA","06","019","06019","Suburb Large",11904.0,643371.5358819584,"CA",12192
+"93907","Monterey County","California","CA","06","053","06053","Suburb Midsize",4904.0,265059.24882629095,"CA",1240
+"94044","San Mateo County","California","CA","06","081","06081","Town Fringe",9648.0,521244.98323272984,"CA",1741
+"94107","San Francisco County","California","CA","06","075","06075","City Large",1722.0,92906.32461435281,"CA",423
+"94117","San Francisco County","California","CA","06","075","06075","City Large",2165.0,116925.35881958419,"CA",659
+"94552","Alameda County","California","CA","06","001","06001","Suburb Large",5510.0,297633.1522468142,"CA",1478
+"94558","Napa County","California","CA","06","055","06055","City Small",20320.0,1098025.9959758548,"CA",5181
+"94707","Alameda County","California","CA","06","001","06001","City Midsize",4670.0,252533.31991951694,"CA",1573
+"93953","Monterey County","California","CA","06","053","06053","Suburb Midsize",2303.0,124360.79141515768,"CA",303
+"94005","San Mateo County","California","CA","06","081","06081","City Small",1342.0,72240.96579476862,"CA",218
+"94019","San Mateo County","California","CA","06","081","06081","Town Fringe",3976.0,214806.39168343385,"CA",898
+"94037","San Mateo County","California","CA","06","081","06081","Town Fringe",115.0,6185.848423876594,"CA",312
+"94041","Santa Clara County","California","CA","06","085","06085","City Small",2903.0,156761.01274312544,"CA",522
+"94112","San Francisco County","California","CA","06","075","06075","City Large",12583.0,680138.3501006039,"CA",1655
+"94514","Contra Costa County","California","CA","06","013","06013","Suburb Small",627.0,34035.61368209255,"CA",270
+"94534","Solano County","California","CA","06","095","06095","City Midsize",10296.0,556299.061032864,"CA",4215
+"94610","Alameda County","California","CA","06","001","06001","City Large",5300.0,286289.64453387,"CA",1166
+"94703","Alameda County","California","CA","06","001","06001","City Midsize",4631.0,250241.6431924883,"CA",1019
+"94963","Marin County","California","CA","06","041","06041","Rural Fringe",60.0,3040.120724346076,"CA",71
+"95123","Santa Clara County","California","CA","06","085","06085","City Large",13553.0,732388.7793427223,"CA",4320
+"95140","Santa Clara County","California","CA","06","085","06085","City Small",493.0,26663.165660630453,"CA",32
+"95228","Calaveras County","California","CA","06","009","06009","Rural Fringe",1124.0,60467.65928906771,"CA",1120
+"95313","Stanislaus County","California","CA","06","099","06099","Town Fringe",625.0,33678.98054996649,"CA",6
+"95357","Stanislaus County","California","CA","06","099","06099","Suburb Large",7016.0,378877.323943662,"CA",11
+"95388","Merced County","California","CA","06","047","06047","Rural Fringe",2964.0,160225.3856472166,"CA",572
+"95409","Sonoma County","California","CA","06","097","06097","Town Fringe",5641.0,304822.1931589539,"CA",2832
+"95540","Humboldt County","California","CA","06","023","06023","Rural Fringe",2729.0,147443.7961099933,"CA",420
+"95552","Trinity County","California","CA","06","105","06105","Rural Fringe",537.0,28877.95439302481,"CA",1
+"95606","Yolo County","California","CA","06","113","06113","Rural Fringe",14.0,559.9463447350773,"CA",20
+"94937","Marin County","California","CA","06","041","06041","Rural Fringe",297.0,16106.089872568755,"CA",158
+"94939","Marin County","California","CA","06","041","06041","City Large",2178.0,117735.8752515091,"CA",641
+"95037","Santa Clara County","California","CA","06","085","06085","Suburb Small",9799.0,529476.5727699527,"CA",5796
+"95139","Santa Clara County","California","CA","06","085","06085","Suburb Small",1734.0,93726.56606304499,"CA",581
+"95249","Calaveras County","California","CA","06","009","06009","Rural Fringe",953.0,51512.16633132125,"CA",350
+"95363","Stanislaus County","California","CA","06","099","06099","Town Fringe",6871.0,371200.59020791424,"CA",59
+"95452","Sonoma County","California","CA","06","097","06097","Town Fringe",1397.0,75521.47551978537,"CA",278
+"95524","Humboldt County","California","CA","06","023","06023","Town Fringe",1063.0,57355.28504359494,"CA",169
+"95560","Humboldt County","California","CA","06","023","06023","Rural Fringe",149.0,7903.675385647216,"CA",39
+"95624","Sacramento County","California","CA","06","067","06067","Suburb Large",17998.0,972661.5560026834,"CA",9
+"95658","Placer County","California","CA","06","061","06061","Town Fringe",2248.0,121412.83031522477,"CA",1204
+"95659","Sutter County","California","CA","06","101","06101","City Small",204.0,11054.037558685446,"CA",56
+"95681","Placer County","California","CA","06","061","06061","Town Fringe",397.0,21476.331321260885,"CA",165
+"95709","El Dorado County","California","CA","06","017","06017","Rural Fringe",1691.0,91458.5177733064,"CA",394
+"95935","Yuba County","California","CA","06","115","06115","Suburb Small",108.0,5708.3366867873965,"CA",54
+"95963","Glenn County","California","CA","06","021","06021","Town Fringe",4730.0,255332.13950368884,"CA",1869
+"96011","Shasta County","California","CA","06","089","06089","Suburb Midsize",62.0,3228.1623071763916,"CA",2
+"95630","Sacramento County","California","CA","06","067","06067","City Small",17940.0,969332.4211938297,"CA",28
+"95651","El Dorado County","California","CA","06","017","06017","Rural Fringe",273.0,14673.09859154931,"CA",134
+"95660","Sacramento County","California","CA","06","067","06067","Suburb Large",8478.0,354746.04000000004,"CA",1
+"95682","El Dorado County","California","CA","06","017","06017","Town Fringe",9192.0,496757.7062374245,"CA",5082
+"95695","Yolo County","California","CA","06","113","06113","Town Fringe",9143.0,494041.3212608988,"CA",3609
+"95828","Sacramento County","California","CA","06","067","06067","Suburb Large",17209.0,764455.11,"CA",1
+"95917","Butte County","California","CA","06","007","06007","Rural Fringe",364.0,19671.89134808854,"CA",155
+"96096","Shasta County","California","CA","06","089","06089","Town Fringe",384.0,20824.68142186453,"CA",60
+"90008","Los Angeles County","California","CA","06","037","06037","City Large",6070.0,377595.16,"CA",55
+"90042","Los Angeles County","California","CA","06","037","06037","City Large",12676.0,459699.74,"CA",1
+"90201","Los Angeles County","California","CA","06","037","06037","City Large",16978.0,758445.5900000001,"CA",459
+"90230","Los Angeles County","California","CA","06","037","06037","Suburb Large",5891.0,268817.8,"CA",603
+"90272","Los Angeles County","California","CA","06","037","06037","City Large",7019.0,379176.51911468816,"CA",2
+"90403","Los Angeles County","California","CA","06","037","06037","City Small",2913.0,185052.95,"CA",243
+"90755","Los Angeles County","California","CA","06","037","06037","City Large",2176.0,137706.25999999998,"CA",429
+"91316","Los Angeles County","California","CA","06","037","06037","City Large",5441.0,306966.98,"CA",1
+"91766","Los Angeles County","California","CA","06","037","06037","City Midsize",13539.0,747079.9500000001,"CA",2213
+"90043","Los Angeles County","California","CA","06","037","06037","City Large",13389.0,671633.36,"CA",457
+"90069","Los Angeles County","California","CA","06","037","06037","City Large",3511.0,225117.15,"CA",52
+"90240","Los Angeles County","California","CA","06","037","06037","Suburb Large",6344.0,389971.47000000003,"CA",957
+"90603","Los Angeles County","California","CA","06","037","06037","Suburb Large",5525.0,298294.5271629779,"CA",1019
+"90620","Orange County","California","CA","06","059","06059","City Small",12235.0,904577.84,"CA",2389
+"90720","Orange County","California","CA","06","059","06059","Suburb Large",6970.0,553987.53,"CA",1508
+"91011","Los Angeles County","California","CA","06","037","06037","Suburb Large",7178.0,387639.6847753185,"CA",1635
+"91340","Los Angeles County","California","CA","06","037","06037","City Large",7791.0,362301.68,"CA",586
+"91706","Los Angeles County","California","CA","06","037","06037","Suburb Large",16216.0,830862.19,"CA",1427
+"91744","Los Angeles County","California","CA","06","037","06037","Suburb Large",18502.0,1174945.9,"CA",2064
+"91803","Los Angeles County","California","CA","06","037","06037","City Large",8009.0,363557.19,"CA",516
+"92057","San Diego County","California","CA","06","073","06073","Suburb Large",11254.0,608090.9725016775,"CA",6387
+"92139","San Diego County","California","CA","06","073","06073","City Large",7093.0,383340.2548625088,"CA",3011
+"92223","Riverside County","California","CA","06","065","06065","Suburb Large",12994.0,702159.812206573,"CA",9814
+"92009","San Diego County","California","CA","06","073","06073","City Small",11169.0,603405.734406439,"CA",6311
+"92007","San Diego County","California","CA","06","073","06073","City Small",2826.0,152592.1864520457,"CA",1218
+"91941","San Diego County","California","CA","06","073","06073","City Large",8678.0,468844.9564050974,"CA",4734
+"92003","San Diego County","California","CA","06","073","06073","Suburb Large",1388.0,74894.36619718309,"CA",1079
+"92019","San Diego County","California","CA","06","073","06073","City Large",10109.0,546147.2434607642,"CA",5619
+"92121","San Diego County","California","CA","06","073","06073","City Large",2572.0,138840.7578806171,"CA",415
+"92128","San Diego County","California","CA","06","073","06073","City Large",11044.0,596733.1052984573,"CA",5996
+"92365","San Bernardino County","California","CA","06","071","06071","Town Fringe",163.0,8786.445338698859,"CA",181
+"92404","San Bernardino County","California","CA","06","071","06071","City Midsize",13422.0,725127.4849094568,"CA",2919
+"92532","Riverside County","California","CA","06","065","06065","Suburb Midsize",3727.0,201354.15828303155,"CA",4138
+"92570","Riverside County","California","CA","06","065","06065","Rural Fringe",8726.0,471479.36284372903,"CA",3659
+"92596","Riverside County","California","CA","06","065","06065","City Small",8161.0,440970.6505700867,"CA",8681
+"92655","Orange County","California","CA","06","059","06059","Suburb Large",1692.0,91458.51777330655,"CA",160
+"92673","Orange County","California","CA","06","059","06059","Suburb Large",6883.0,371842.0590207915,"CA",3566
+"92868","Orange County","California","CA","06","059","06059","City Midsize",3816.0,275501.33,"CA",439
+"93255","Kern County","California","CA","06","029","06029","Town Fringe",332.0,17823.91683433936,"CA",20
+"93283","Kern County","California","CA","06","029","06029","Rural Fringe",911.0,49167.23004694835,"CA",90
+"93405","San Luis Obispo County","California","CA","06","079","06079","City Small",5751.0,310699.12139503687,"CA",1902
+"93664","Fresno County","California","CA","06","019","06019","Rural Fringe",1900.0,102701.05298457408,"CA",50
+"92252","San Bernardino County","California","CA","06","071","06071","Rural Fringe",4115.0,222227.4647887324,"CA",1238
+"92282","Riverside County","California","CA","06","065","06065","Suburb Large",1371.0,74112.56874580815,"CA",131
+"92397","Los Angeles County","California","CA","06","037","06037","Rural Fringe",1699.0,91777.16297786718,"CA",153
+"92553","Riverside County","California","CA","06","065","06065","Suburb Large",15189.0,820706.6599597586,"CA",3321
+"92585","Riverside County","California","CA","06","065","06065","City Small",5572.0,300981.737089202,"CA",4987
+"92703","Orange County","California","CA","06","059","06059","City Large",10322.0,633886.01,"CA",774
+"92833","Orange County","California","CA","06","059","06059","Suburb Large",12007.0,775774.6500000001,"CA",1959
+"92869","Orange County","California","CA","06","059","06059","City Midsize",9689.0,741840.2000000001,"CA",2178
+"93249","Kern County","California","CA","06","029","06029","Rural Fringe",131.0,7112.152917505032,"CA",123
+"93311","Kern County","California","CA","06","029","06029","Rural Fringe",12468.0,673822.3541247481,"CA",10850
+"93426","Monterey County","California","CA","06","053","06053","Rural Fringe",513.0,27763.152246814232,"CA",287
+"93543","Los Angeles County","California","CA","06","037","06037","Suburb Large",1818.0,97996.8209255533,"CA",848
+"93553","Los Angeles County","California","CA","06","037","06037","Suburb Large",466.0,25210.72434607646,"CA",139
+"93630","Fresno County","California","CA","06","019","06019","Town Fringe",4540.0,245218.7659289068,"CA",1895
+"93653","Madera County","California","CA","06","039","06039","Rural Fringe",459.0,24863.3601609658,"CA",91
+"93730","Fresno County","California","CA","06","019","06019","Suburb Large",3228.0,174218.1153588197,"CA",3534
+"93923","Monterey County","California","CA","06","053","06053","Suburb Midsize",7662.0,414148.1623071763,"CA",1201
+"94062","San Mateo County","California","CA","06","081","06081","Town Fringe",10263.0,554697.0221327969,"CA",2639
+"94134","San Francisco County","California","CA","06","075","06075","City Large",5316.0,286970.0134138158,"CA",748
+"93667","Fresno County","California","CA","06","019","06019","Rural Fringe",232.0,12472.669349429914,"CA",171
+"93675","Fresno County","California","CA","06","019","06019","Town Fringe",179.0,9592.327297116031,"CA",310
+"93703","Fresno County","California","CA","06","019","06019","City Large",9006.0,353672.9,"CA",1630
+"93704","Fresno County","California","CA","06","019","06019","City Large",9918.0,338812.56999999995,"CA",2969
+"93711","Fresno County","California","CA","06","019","06019","City Large",11508.0,570061.27,"CA",6199
+"93960","Monterey County","California","CA","06","053","06053","Town Fringe",3837.0,207207.00201207242,"CA",1483
+"94025","San Mateo County","California","CA","06","081","06081","City Small",10457.0,565094.7753185778,"CA",2390
+"94132","San Francisco County","California","CA","06","075","06075","City Large",4268.0,230449.3293091884,"CA",462
+"94536","Alameda County","California","CA","06","001","06001","City Midsize",13550.0,732354.9698189128,"CA",3834
+"94596","Contra Costa County","California","CA","06","013","06013","Suburb Large",3194.0,172616.07645875248,"CA",1287
+"94619","Alameda County","California","CA","06","001","06001","Suburb Large",6923.0,374018.40375586844,"CA",1667
+"94949","Marin County","California","CA","06","041","06041","Suburb Midsize",3509.0,189576.2173038229,"CA",1151
+"95148","Santa Clara County","California","CA","06","085","06085","City Small",11513.0,621991.9986586183,"CA",3185
+"95376","San Joaquin County","California","CA","06","077","06077","Suburb Small",13154.0,710840.194500335,"CA",5601
+"95415","Mendocino County","California","CA","06","045","06045","Rural Fringe",103.0,5467.035546613017,"CA",77
+"95446","Sonoma County","California","CA","06","097","06097","Suburb Large",2358.0,127347.65258215972,"CA",232
+"95492","Sonoma County","California","CA","06","097","06097","Suburb Large",6424.0,347007.8739101274,"CA",2177
+"94303","San Mateo County","California","CA","06","081","06081","City Small",9753.0,527164.9899396376,"CA",729
+"94404","San Mateo County","California","CA","06","081","06081","Town Fringe",6460.0,349053.6150234742,"CA",990
+"94506","Contra Costa County","California","CA","06","013","06013","Suburb Large",5970.0,322573.8564721664,"CA",2864
+"94510","Solano County","California","CA","06","095","06095","Suburb Midsize",9755.0,527261.3279678067,"CA",2138
+"94556","Contra Costa County","California","CA","06","013","06013","Suburb Large",4176.0,225585.31857813546,"CA",1485
+"94571","Solano County","California","CA","06","095","06095","Rural Fringe",1882.0,101745.57344064383,"CA",2732
+"94597","Contra Costa County","California","CA","06","013","06013","Suburb Large",4103.0,221773.58148893365,"CA",1189
+"94940","Marin County","California","CA","06","041","06041","Rural Fringe",492.0,26701.60965794768,"CA",22
+"95070","Santa Clara County","California","CA","06","085","06085","City Midsize",9148.0,494114.0308517775,"CA",3951
+"95120","Santa Clara County","California","CA","06","085","06085","City Large",11092.0,599251.7236753859,"CA",4882
+"95136","Santa Clara County","California","CA","06","085","06085","City Large",8275.0,447233.38698859815,"CA",2167
+"95209","San Joaquin County","California","CA","06","077","06077","Suburb Small",10119.0,546754.9027498318,"CA",5261
+"95220","San Joaquin County","California","CA","06","077","06077","Suburb Small",2060.0,111313.81623071761,"CA",832
+"95317","Merced County","California","CA","06","047","06047","Town Fringe",334.0,17939.704896042917,"CA",13
+"95377","San Joaquin County","California","CA","06","077","06077","Suburb Small",6711.0,362698.52448021463,"CA",5370
+"95449","Mendocino County","California","CA","06","045","06045","Town Fringe",510.0,27608.920187793432,"CA",65
+"95451","Lake County","California","CA","06","033","06033","Rural Fringe",3514.0,189822.15291750513,"CA",1176
+"95472","Sonoma County","California","CA","06","097","06097","Rural Fringe",9968.0,538566.8477531858,"CA",3371
+"95521","Humboldt County","California","CA","06","023","06023","Town Fringe",3744.0,202087.78672032186,"CA",846
+"95607","Yolo County","California","CA","06","113","06113","Rural Fringe",423.0,22639.302481556013,"CA",35
+"90020","Los Angeles County","California","CA","06","037","06037","City Large",1511.0,97409.14,"CA",1
+"90011","Los Angeles County","California","CA","06","037","06037","City Large",14331.0,652141.5900000001,"CA",2
+"90013","Los Angeles County","California","CA","06","037","06037","City Large",59.0,7054.63,"CA",1
+"90015","Los Angeles County","California","CA","06","037","06037","City Large",813.0,48669.05,"CA",1
+"90017","Los Angeles County","California","CA","06","037","06037","City Large",418.0,35711.63,"CA",1
+"90401","Los Angeles County","California","CA","06","037","06037","City Small",399.0,30550.300000000003,"CA",23
+"90502","Los Angeles County","California","CA","06","037","06037","City Large",4365.0,220227.35,"CA",358
+"90260","Los Angeles County","California","CA","06","037","06037","Suburb Large",8109.0,357297.52999999997,"CA",318
+"90211","Los Angeles County","California","CA","06","037","06037","Suburb Large",1729.0,119931.78,"CA",88
+"90212","Los Angeles County","California","CA","06","037","06037","Suburb Large",2143.0,150512.46000000002,"CA",111
+"90036","Los Angeles County","California","CA","06","037","06037","City Large",5590.0,403679.26000000007,"CA",2
+"90266","Los Angeles County","California","CA","06","037","06037","Suburb Large",13140.0,688714.2300000001,"CA",1713
+"90270","Los Angeles County","California","CA","06","037","06037","City Large",4636.0,187544.16000000003,"CA",139
+"90038","Los Angeles County","California","CA","06","037","06037","City Large",2812.0,201853.17999999996,"CA",4
+"91321","Los Angeles County","California","CA","06","037","06037","City Large",6175.0,333748.316566063,"CA",1647
+"90245","Los Angeles County","California","CA","06","037","06037","Suburb Large",4920.0,289508.24,"CA",564
+"90247","Los Angeles County","California","CA","06","037","06037","City Large",9186.0,529068.89,"CA",565
+"90291","Los Angeles County","California","CA","06","037","06037","City Large",8952.0,323653.80000000005,"CA",4
+"90249","Los Angeles County","California","CA","06","037","06037","City Large",6217.0,378631.39,"CA",889
+"90048","Los Angeles County","California","CA","06","037","06037","City Large",5160.0,333901.16000000003,"CA",41
+"91214","Los Angeles County","California","CA","06","037","06037","City Midsize",9765.0,446632.37000000005,"CA",823
+"90292","Los Angeles County","California","CA","06","037","06037","City Large",1615.0,82095.03,"CA",1
+"90701","Los Angeles County","California","CA","06","037","06037","City Small",4165.0,242818.8,"CA",443
+"90254","Los Angeles County","California","CA","06","037","06037","Suburb Large",6090.0,244875.63999999996,"CA",570
+"90301","Los Angeles County","California","CA","06","037","06037","Suburb Large",5799.0,307228.50999999995,"CA",317
+"90302","Los Angeles County","California","CA","06","037","06037","Suburb Large",4741.0,212416.30000000002,"CA",239
+"90710","Los Angeles County","California","CA","06","037","06037","City Large",5665.0,360908.28,"CA",177
+"90713","Los Angeles County","California","CA","06","037","06037","City Large",10659.0,520137.35,"CA",1355
+"90062","Los Angeles County","California","CA","06","037","06037","City Large",7437.0,395790.44999999995,"CA",2
+"90303","Los Angeles County","California","CA","06","037","06037","Suburb Large",5324.0,270596.76,"CA",298
+"90716","Los Angeles County","California","CA","06","037","06037","City Small",2500.0,122438.79000000002,"CA",118
+"91304","Los Angeles County","California","CA","06","037","06037","City Large",9746.0,526456.3581488929,"CA",29
+"90305","Los Angeles County","California","CA","06","037","06037","Suburb Large",4851.0,247977.22999999998,"CA",380
+"90660","Los Angeles County","California","CA","06","037","06037","Suburb Large",15664.0,745132.3,"CA",1488
+"90810","Los Angeles County","California","CA","06","037","06037","City Large",8824.0,414288.16000000003,"CA",805
+"90250","Los Angeles County","California","CA","06","037","06037","City Large",16615.0,947191.87,"CA",1217
+"90255","Los Angeles County","California","CA","06","037","06037","City Large",12573.0,621668.3599999999,"CA",423
+"90680","Orange County","California","CA","06","059","06059","Suburb Large",4620.0,378706.14,"CA",821
+"90712","Los Angeles County","California","CA","06","037","06037","City Large",10222.0,543600.17,"CA",1413
+"90813","Los Angeles County","California","CA","06","037","06037","City Large",6485.0,412249.63000000006,"CA",227
+"90814","Los Angeles County","California","CA","06","037","06037","City Large",4783.0,263540.45999999996,"CA",478
+"90021","Los Angeles County","California","CA","06","037","06037","City Large",242.0,22850.159999999996,"CA",1
+"90265","Los Angeles County","California","CA","06","037","06037","City Small",6306.0,340600.1743796112,"CA",1146
+"90706","Los Angeles County","California","CA","06","037","06037","Suburb Large",16528.0,860805.0499999999,"CA",1582
+"90275","Los Angeles County","California","CA","06","037","06037","City Large",8785.0,474630.18108651886,"CA",2255
+"90274","Los Angeles County","California","CA","06","037","06037","Suburb Large",10323.0,706675.71,"CA",1347
+"90715","Los Angeles County","California","CA","06","037","06037","City Small",4458.0,267839.01,"CA",535
+"90717","Los Angeles County","California","CA","06","037","06037","City Large",7199.0,419867.06999999995,"CA",365
+"91006","Los Angeles County","California","CA","06","037","06037","City Small",11177.0,644486.1799999999,"CA",1964
+"90277","Los Angeles County","California","CA","06","037","06037","Suburb Large",8990.0,450223.82,"CA",913
+"90731","Los Angeles County","California","CA","06","037","06037","City Large",11395.0,615757.9812206571,"CA",29
+"91042","Los Angeles County","California","CA","06","037","06037","City Large",7541.0,337813.13,"CA",5
+"90740","Orange County","California","CA","06","059","06059","Suburb Large",5520.0,378331.97000000003,"CA",832
+"90744","Los Angeles County","California","CA","06","037","06037","City Large",10947.0,568159.2899999999,"CA",1
+"90745","Los Angeles County","California","CA","06","037","06037","City Large",13692.0,793887.15,"CA",1244
+"90503","Los Angeles County","California","CA","06","037","06037","City Midsize",9727.0,572023.8899999999,"CA",979
+"90304","Los Angeles County","California","CA","06","037","06037","City Large",4461.0,199077.13999999996,"CA",193
+"90746","Los Angeles County","California","CA","06","037","06037","City Large",7693.0,517988.36000000004,"CA",1336
+"91016","Los Angeles County","California","CA","06","037","06037","Suburb Large",12000.0,515231.10000000003,"CA",1453
+"91020","Los Angeles County","California","CA","06","037","06037","City Midsize",1541.0,60002.350000000006,"CA",81
+"91024","Los Angeles County","California","CA","06","037","06037","City Midsize",4055.0,167989.36,"CA",677
+"90046","Los Angeles County","California","CA","06","037","06037","City Large",8376.0,517716.68,"CA",53
+"90402","Los Angeles County","California","CA","06","037","06037","City Small",4491.0,197803.67,"CA",523
+"90405","Los Angeles County","California","CA","06","037","06037","City Small",6474.0,291494.26,"CA",765
+"90059","Los Angeles County","California","CA","06","037","06037","City Large",8010.0,384733.6,"CA",313
+"90061","Los Angeles County","California","CA","06","037","06037","City Large",5536.0,276158.85,"CA",208
+"90504","Los Angeles County","California","CA","06","037","06037","City Midsize",9557.0,507904.01,"CA",894
+"90803","Los Angeles County","California","CA","06","037","06037","City Large",9422.0,460451.06000000006,"CA",864
+"91101","Los Angeles County","California","CA","06","037","06037","City Midsize",1436.0,66688.75,"CA",3
+"90505","Los Angeles County","California","CA","06","037","06037","City Midsize",9642.0,567609.9800000001,"CA",1100
+"91104","Los Angeles County","California","CA","06","037","06037","City Midsize",11501.0,424069.69,"CA",231
+"90604","Los Angeles County","California","CA","06","037","06037","Suburb Large",10436.0,633840.91,"CA",1404
+"90804","Los Angeles County","California","CA","06","037","06037","City Large",6393.0,363587.66,"CA",308
+"90606","Los Angeles County","California","CA","06","037","06037","Suburb Large",8596.0,405953.36,"CA",803
+"91106","Los Angeles County","California","CA","06","037","06037","City Midsize",5198.0,228168.13,"CA",2
+"90621","Orange County","California","CA","06","059","06059","Suburb Large",5754.0,424139.95999999996,"CA",1259
+"90623","Los Angeles County","California","CA","06","037","06037","City Small",4117.0,322661.72,"CA",856
+"90805","Los Angeles County","California","CA","06","037","06037","City Large",19910.0,932782.0299999999,"CA",1880
+"91107","Los Angeles County","California","CA","06","037","06037","City Midsize",9572.0,517302.64252179704,"CA",511
+"91108","Los Angeles County","California","CA","06","037","06037","Suburb Large",5866.0,256094.38,"CA",568
+"90808","Los Angeles County","California","CA","06","037","06037","City Large",14556.0,817615.4400000001,"CA",2772
+"90241","Los Angeles County","California","CA","06","037","06037","Suburb Large",9129.0,563683.97,"CA",1001
+"90640","Los Angeles County","California","CA","06","037","06037","City Small",13687.0,698668.28,"CA",1366
+"90703","Los Angeles County","California","CA","06","037","06037","City Small",13960.0,1044631.9599999998,"CA",2235
+"91010","Los Angeles County","California","CA","06","037","06037","Suburb Large",7226.0,385194.35,"CA",763
+"91356","Los Angeles County","California","CA","06","037","06037","City Large",6613.0,357381.54258886655,"CA",2
+"91761","San Bernardino County","California","CA","06","071","06071","Suburb Large",13739.0,742347.9208584838,"CA",6987
+"91722","Los Angeles County","California","CA","06","037","06037","Suburb Large",9362.0,577785.63,"CA",1517
+"91362","Ventura County","California","CA","06","111","06111","City Midsize",9294.0,502215.0167672701,"CA",2354
+"91364","Los Angeles County","California","CA","06","037","06037","City Large",7752.0,418847.75989268965,"CA",38
+"91411","Los Angeles County","California","CA","06","037","06037","City Large",3615.0,180026.19,"CA",2
+"91710","San Bernardino County","California","CA","06","071","06071","Suburb Large",16978.0,917665.5667337355,"CA",4943
+"91367","Los Angeles County","California","CA","06","037","06037","City Large",8401.0,453887.4782025485,"CA",4
+"91306","Los Angeles County","California","CA","06","037","06037","City Large",9311.0,502977.36418511014,"CA",1
+"91377","Ventura County","California","CA","06","111","06111","Suburb Midsize",2911.0,157378.3970489605,"CA",931
+"91381","Los Angeles County","California","CA","06","037","06037","Town Fringe",3028.0,163631.8645204561,"CA",3272
+"91342","Los Angeles County","California","CA","06","037","06037","City Large",18566.0,1003146.6398390342,"CA",78
+"91326","Los Angeles County","California","CA","06","037","06037","City Large",9101.0,491551.8779342724,"CA",2
+"91724","Los Angeles County","California","CA","06","037","06037","Suburb Large",7460.0,524118.92999999993,"CA",1495
+"91387","Los Angeles County","California","CA","06","037","06037","Rural Fringe",4966.0,268272.59557344066,"CA",3814
+"91390","Los Angeles County","California","CA","06","037","06037","Rural Fringe",9248.0,499566.2508383635,"CA",2336
+"91733","Los Angeles County","California","CA","06","037","06037","Suburb Large",9221.0,474241.92,"CA",709
+"91335","Los Angeles County","California","CA","06","037","06037","City Large",14680.0,793300.1408450695,"CA",2
+"91737","San Bernardino County","California","CA","06","071","06071","Suburb Large",6797.0,367239.2555331992,"CA",1951
+"91402","Los Angeles County","California","CA","06","037","06037","City Large",7141.0,396456.25,"CA",1
+"91602","Los Angeles County","California","CA","06","037","06037","City Large",3578.0,174768.01,"CA",1
+"91406","Los Angeles County","California","CA","06","037","06037","City Large",10614.0,515417.85,"CA",4
+"91351","Los Angeles County","California","CA","06","037","06037","Rural Fringe",6655.0,359543.07176391676,"CA",2265
+"91204","Los Angeles County","California","CA","06","037","06037","City Midsize",1729.0,100587.72,"CA",4
+"91307","Los Angeles County","California","CA","06","037","06037","Suburb Midsize",8938.0,482919.66465459415,"CA",267
+"91345","Los Angeles County","California","CA","06","037","06037","City Large",5083.0,276478.14,"CA",1
+"91748","Los Angeles County","California","CA","06","037","06037","Suburb Large",11562.0,763529.26,"CA",1716
+"91350","Los Angeles County","California","CA","06","037","06037","City Large",8450.0,456473.7156270959,"CA",5973
+"91606","Los Angeles County","California","CA","06","037","06037","City Large",8105.0,405610.82999999996,"CA",1
+"91762","San Bernardino County","California","CA","06","071","06071","Suburb Large",12290.0,664075.7947686126,"CA",4423
+"91764","San Bernardino County","California","CA","06","071","06071","Suburb Large",9846.0,531932.662642522,"CA",1859
+"91750","Los Angeles County","California","CA","06","037","06037","Suburb Large",9036.0,488338.0751173709,"CA",2218
+"91752","Riverside County","California","CA","06","065","06065","Suburb Large",8411.0,454312.1864520455,"CA",3621
+"91755","Los Angeles County","California","CA","06","037","06037","City Small",6361.0,347653.52,"CA",618
+"92102","San Diego County","California","CA","06","073","06073","City Large",8660.0,419363.55999999994,"CA",1785
+"91910","San Diego County","California","CA","06","073","06073","City Large",15291.0,826322.8370221327,"CA",5088
+"92026","San Diego County","California","CA","06","073","06073","City Small",9897.0,534831.9986586182,"CA",7048
+"92103","San Diego County","California","CA","06","073","06073","City Large",7514.0,421341.59,"CA",1821
+"92104","San Diego County","California","CA","06","073","06073","City Large",10953.0,600097.29,"CA",2366
+"91914","San Diego County","California","CA","06","073","06073","City Large",2441.0,131854.11804158284,"CA",2714
+"91915","San Diego County","California","CA","06","073","06073","City Large",6054.0,327176.6599597581,"CA",3480
+"91916","San Diego County","California","CA","06","073","06073","Rural Fringe",481.0,26088.859825620384,"CA",265
+"91763","San Bernardino County","California","CA","06","071","06071","Suburb Large",7805.0,421487.2568745808,"CA",1168
+"91942","San Diego County","California","CA","06","073","06073","City Large",9070.0,489882.21998658654,"CA",3208
+"92028","San Diego County","California","CA","06","073","06073","City Small",14877.0,804006.8142186445,"CA",9208
+"92029","San Diego County","California","CA","06","073","06073","City Small",6769.0,365598.77263581485,"CA",4302
+"92064","San Diego County","California","CA","06","073","06073","City Large",13042.0,704741.415157612,"CA",8586
+"92107","San Diego County","California","CA","06","073","06073","City Large",8910.0,402598.25,"CA",1962
+"91780","Los Angeles County","California","CA","06","037","06037","Suburb Large",12176.0,545164.38,"CA",1203
+"91784","San Bernardino County","California","CA","06","071","06071","Suburb Large",8465.0,457414.3796109995,"CA",2645
+"91767","Los Angeles County","California","CA","06","037","06037","City Midsize",9846.0,531874.7686116699,"CA",1648
+"91978","San Diego County","California","CA","06","073","06073","City Large",2357.0,127294.39302481562,"CA",1124
+"91977","San Diego County","California","CA","06","073","06073","City Large",13642.0,737199.5305164319,"CA",6460
+"91935","San Diego County","California","CA","06","073","06073","Rural Fringe",2299.0,124061.5962441315,"CA",1999
+"92040","San Diego County","California","CA","06","073","06073","City Large",9619.0,519614.2253521124,"CA",6282
+"92054","San Diego County","California","CA","06","073","06073","Suburb Large",8390.0,453265.00335345394,"CA",2519
+"92110","San Diego County","California","CA","06","073","06073","City Large",5778.0,379901.06,"CA",1665
+"91768","Los Angeles County","California","CA","06","037","06037","City Midsize",7383.0,371374.85,"CA",1049
+"92056","San Diego County","California","CA","06","073","06073","Suburb Large",14075.0,760514.1113346756,"CA",5823
+"91773","Los Angeles County","California","CA","06","037","06037","Suburb Large",10469.0,682302.65,"CA",1627
+"91775","Los Angeles County","California","CA","06","037","06037","Suburb Large",7981.0,380578.08999999997,"CA",934
+"92058","San Diego County","California","CA","06","073","06073","Suburb Large",5514.0,297806.83433936955,"CA",2803
+"92113","San Diego County","California","CA","06","073","06073","City Large",8924.0,427977.4,"CA",1432
+"91776","Los Angeles County","California","CA","06","037","06037","Suburb Large",8502.0,437721.95999999996,"CA",625
+"91945","San Diego County","California","CA","06","073","06073","City Large",6943.0,374973.8832997988,"CA",2580
+"91950","San Diego County","California","CA","06","073","06073","City Large",9305.0,502644.35949027544,"CA",1879
+"92082","San Diego County","California","CA","06","073","06073","City Small",6706.0,362274.2723004696,"CA",4563
+"92083","San Diego County","California","CA","06","073","06073","Suburb Large",7097.0,383345.34540576796,"CA",2654
+"92075","San Diego County","California","CA","06","073","06073","City Large",2930.0,158333.87659289077,"CA",1345
+"92070","San Diego County","California","CA","06","073","06073","Rural Fringe",285.0,15343.74245472837,"CA",107
+"91786","San Bernardino County","California","CA","06","071","06071","Suburb Large",9548.0,515759.40979208576,"CA",2202
+"91902","San Diego County","California","CA","06","073","06073","City Large",5861.0,316667.7531857817,"CA",2798
+"91962","San Diego County","California","CA","06","073","06073","Rural Fringe",350.0,19020.241448692148,"CA",310
+"92065","San Diego County","California","CA","06","073","06073","Town Fringe",11112.0,600409.6042924204,"CA",7641
+"92116","San Diego County","California","CA","06","073","06073","City Large",9276.0,504640.38,"CA",2006
+"92071","San Diego County","California","CA","06","073","06073","City Large",12642.0,683101.1267605629,"CA",7850
+"92117","San Diego County","California","CA","06","073","06073","City Large",13630.0,736485.3521126759,"CA",5864
+"91790","Los Angeles County","California","CA","06","037","06037","Suburb Large",11113.0,648390.78,"CA",1940
+"92011","San Diego County","California","CA","06","073","06073","City Small",5634.0,304474.8289738429,"CA",2515
+"92078","San Diego County","California","CA","06","073","06073","City Small",8625.0,465776.5727699536,"CA",6318
+"92081","San Diego County","California","CA","06","073","06073","Suburb Large",6379.0,344715.7411133467,"CA",2938
+"92119","San Diego County","California","CA","06","073","06073","City Large",7308.0,394809.73172367597,"CA",3484
+"92120","San Diego County","California","CA","06","073","06073","City Large",8915.0,481588.101945003,"CA",4485
+"91792","Los Angeles County","California","CA","06","037","06037","Suburb Large",4592.0,288766.1,"CA",850
+"91801","Los Angeles County","California","CA","06","037","06037","Suburb Large",11130.0,552858.9,"CA",721
+"92020","San Diego County","California","CA","06","073","06073","City Large",10352.0,559584.6613011406,"CA",4836
+"92122","San Diego County","California","CA","06","073","06073","City Large",6278.0,339234.3460764589,"CA",2303
+"92123","San Diego County","California","CA","06","073","06073","City Large",5524.0,298299.1616364854,"CA",2685
+"92129","San Diego County","California","CA","06","073","06073","City Large",13100.0,707911.227364185,"CA",7604
+"91932","San Diego County","California","CA","06","073","06073","Suburb Large",5835.0,315181.95841716963,"CA",1107
+"92091","San Diego County","California","CA","06","073","06073","City Large",962.0,51965.5935613682,"CA",292
+"91906","San Diego County","California","CA","06","073","06073","Rural Fringe",375.0,20342.079141515747,"CA",590
+"92021","San Diego County","California","CA","06","073","06073","City Large",10345.0,558870.9389671363,"CA",6019
+"92101","San Diego County","California","CA","06","073","06073","City Large",1352.0,81263.2,"CA",154
+"92086","San Diego County","California","CA","06","073","06073","Rural Fringe",299.0,16163.983903420532,"CA",150
+"92127","San Diego County","California","CA","06","073","06073","City Large",8873.0,479493.73574782006,"CA",8130
+"92130","San Diego County","California","CA","06","073","06073","City Large",10430.0,563647.4245472838,"CA",7876
+"92024","San Diego County","California","CA","06","073","06073","City Small",13526.0,730859.4500335343,"CA",6983
+"92027","San Diego County","California","CA","06","073","06073","Town Fringe",10897.0,588877.598926894,"CA",6155
+"92401","San Bernardino County","California","CA","06","071","06071","City Midsize",432.0,22118.62,"CA",23
+"93309","Kern County","California","CA","06","029","06029","Rural Fringe",13139.0,709971.7840375585,"CA",6147
+"93433","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",3925.0,211916.32461435272,"CA",642
+"93721","Fresno County","California","CA","06","019","06019","City Large",769.0,41706.13,"CA",174
+"92866","Orange County","California","CA","06","059","06059","City Midsize",4283.0,263100.81,"CA",326
+"93035","Ventura County","California","CA","06","111","06111","City Midsize",7502.0,405351.9919517102,"CA",668
+"93950","Monterey County","California","CA","06","053","06053","Suburb Midsize",5242.0,283369.94634473516,"CA",610
+"93202","Kings County","California","CA","06","031","06031","Town Fringe",399.0,21543.950368879938,"CA",398
+"94102","San Francisco County","California","CA","06","075","06075","City Large",155.0,8429.356136820928,"CA",66
+"94103","San Francisco County","California","CA","06","075","06075","City Large",595.0,32076.941649899396,"CA",138
+"93223","Tulare County","California","CA","06","107","06107","Suburb Midsize",1323.0,71309.57075788065,"CA",681
+"94111","San Francisco County","California","CA","06","075","06075","City Large",26.0,1196.7806841046288,"CA",3
+"93235","Tulare County","California","CA","06","107","06107","City Midsize",400.0,21568.034875922196,"CA",227
+"92377","San Bernardino County","California","CA","06","071","06071","Suburb Large",5310.0,286989.00737759896,"CA",2542
+"92595","Riverside County","California","CA","06","065","06065","Suburb Midsize",8031.0,433974.28571428574,"CA",4430
+"92602","Orange County","California","CA","06","059","06059","City Midsize",3772.0,186612.87000000002,"CA",2253
+"92604","Orange County","California","CA","06","059","06059","City Midsize",6128.0,405821.25,"CA",927
+"92610","Orange County","California","CA","06","059","06059","Suburb Large",1759.0,95207.72635814885,"CA",862
+"92612","Orange County","California","CA","06","059","06059","City Midsize",2356.0,144955.56,"CA",335
+"92614","Orange County","California","CA","06","059","06059","City Midsize",4492.0,220566.52000000002,"CA",452
+"92617","Orange County","California","CA","06","059","06059","City Midsize",977.0,50412.78,"CA",573
+"92624","Orange County","California","CA","06","059","06059","Suburb Large",2247.0,121239.14822266945,"CA",430
+"93304","Kern County","California","CA","06","029","06029","Rural Fringe",11595.0,626744.3997317231,"CA",3178
+"93402","San Luis Obispo County","California","CA","06","079","06079","City Small",4266.0,230377.07578806157,"CA",1554
+"93428","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",3815.0,206005.58685446007,"CA",538
+"93453","San Luis Obispo County","California","CA","06","079","06079","Suburb Small",1979.0,106951.85781354811,"CA",350
+"93427","Santa Barbara County","California","CA","06","083","06083","Suburb Small",518.0,27908.115358819585,"CA",623
+"93301","Kern County","California","CA","06","029","06029","Town Fringe",2327.0,125793.7826961772,"CA",839
+"94158","San Francisco County","California","CA","06","075","06075","City Large",164.0,8868.42387659289,"CA",3
+"92305","San Bernardino County","California","CA","06","071","06071","Town Fringe",630.0,33992.53521126761,"CA",7
+"92308","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",14207.0,767684.1582830314,"CA",4322
+"92281","Imperial County","California","CA","06","025","06025","Town Fringe",515.0,27927.10932260228,"CA",2
+"92283","Imperial County","California","CA","06","025","06025","Rural Fringe",540.0,29071.08651911468,"CA",2
+"92629","Orange County","California","CA","06","059","06059","Suburb Large",6670.0,360310.50972501683,"CA",1359
+"92637","Orange County","California","CA","06","059","06059","Suburb Large",2009.0,197639.05,"CA",191
+"92647","Orange County","California","CA","06","059","06059","Suburb Large",13322.0,1083211.3,"CA",1986
+"92649","Orange County","California","CA","06","059","06059","Suburb Large",9707.0,709013.24,"CA",1351
+"93305","Kern County","California","CA","06","029","06029","Town Fringe",9185.0,496366.8075117371,"CA",1701
+"93306","Kern County","California","CA","06","029","06029","Town Fringe",15703.0,848498.9872568744,"CA",9134
+"93307","Kern County","California","CA","06","029","06029","Rural Fringe",22503.0,1215921.193829643,"CA",5973
+"93308","Kern County","California","CA","06","029","06029","Town Fringe",16082.0,869010.1140174371,"CA",5664
+"93312","Kern County","California","CA","06","029","06029","Rural Fringe",13918.0,752075.030181086,"CA",11408
+"93313","Kern County","California","CA","06","029","06029","Rural Fringe",11636.0,628809.5908786053,"CA",10242
+"93422","San Luis Obispo County","California","CA","06","079","06079","Suburb Small",7329.0,395981.971830986,"CA",3896
+"93430","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",1635.0,88240.53655264922,"CA",307
+"92285","San Bernardino County","California","CA","06","071","06071","Rural Fringe",2139.0,115478.00804828978,"CA",207
+"92660","Orange County","California","CA","06","059","06059","City Midsize",8189.0,602585.22,"CA",1104
+"93432","San Luis Obispo County","California","CA","06","079","06079","Suburb Small",876.0,47478.12206572771,"CA",304
+"93434","Santa Barbara County","California","CA","06","083","06083","Town Fringe",229.0,12410.14084507042,"CA",494
+"93444","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",6500.0,351263.31321260903,"CA",3244
+"93446","San Luis Obispo County","California","CA","06","079","06079","City Small",12344.0,667028.8464118041,"CA",5989
+"93449","San Luis Obispo County","California","CA","06","079","06079","Town Fringe",2742.0,147979.65794768612,"CA",661
+"93451","Monterey County","California","CA","06","053","06053","Rural Fringe",745.0,40231.18712273641,"CA",690
+"93516","Kern County","California","CA","06","029","06029","Town Fringe",1021.0,55020.07377598928,"CA",124
+"92154","San Diego County","California","CA","06","073","06073","City Large",13559.0,732745.8685446007,"CA",5821
+"92173","San Diego County","California","CA","06","073","06073","Suburb Large",3430.0,185243.43393695517,"CA",853
+"92201","Riverside County","California","CA","06","065","06065","Rural Fringe",14534.0,785483.5345405769,"CA",2
+"92307","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",10699.0,578146.8410462774,"CA",4976
+"92662","Orange County","California","CA","06","059","06059","City Midsize",1437.0,45448.42,"CA",73
+"92675","Orange County","California","CA","06","059","06059","Suburb Large",11675.0,630937.3105298453,"CA",3122
+"92708","Orange County","California","CA","06","059","06059","Suburb Large",14455.0,1254565.63,"CA",2930
+"92688","Orange County","California","CA","06","059","06059","Suburb Large",7821.0,422539.0744466801,"CA",2326
+"92804","Orange County","California","CA","06","059","06059","Suburb Large",14766.0,1261856.78,"CA",445
+"93562","San Bernardino County","California","CA","06","071","06071","Rural Fringe",414.0,22272.488262910803,"CA",81
+"93602","Fresno County","California","CA","06","019","06019","Rural Fringe",856.0,46195.184439973185,"CA",296
+"93603","Tulare County","California","CA","06","107","06107","Town Fringe",233.0,12574.097920858487,"CA",7
+"93604","Madera County","California","CA","06","039","06039","Rural Fringe",2321.0,125292.1864520456,"CA",69
+"93463","Santa Barbara County","California","CA","06","083","06083","Suburb Small",2102.0,113499.42991281026,"CA",692
+"93514","Mono County","California","CA","06","051","06051","City Large",4236.0,228914.90945674048,"CA",971
+"93561","Kern County","California","CA","06","029","06029","Town Fringe",7308.0,394862.53521126776,"CA",2712
+"93455","Santa Barbara County","California","CA","06","083","06083","Suburb Small",13438.0,726111.6834339367,"CA",3696
+"93458","Santa Barbara County","California","CA","06","083","06083","Town Fringe",8925.0,482200.8517773307,"CA",1759
+"93501","Kern County","California","CA","06","029","06029","Rural Fringe",2262.0,122146.00268276327,"CA",208
+"93505","Kern County","California","CA","06","029","06029","Rural Fringe",3579.0,193339.78537894046,"CA",1567
+"93510","Los Angeles County","California","CA","06","037","06037","Rural Fringe",1598.0,86185.07042253521,"CA",862
+"92210","Riverside County","California","CA","06","065","06065","Suburb Large",4055.0,219071.55600268277,"CA",1954
+"92311","San Bernardino County","California","CA","06","071","06071","Town Fringe",10604.0,573162.4077800135,"CA",2257
+"92325","San Bernardino County","California","CA","06","071","06071","Rural Fringe",406.0,21939.483568075128,"CA",148
+"92663","Orange County","California","CA","06","059","06059","City Midsize",6592.0,329264.55000000005,"CA",486
+"92676","Orange County","California","CA","06","059","06059","City Midsize",4019.0,217131.87793427228,"CA",182
+"92677","Orange County","California","CA","06","059","06059","Suburb Large",15881.0,858144.1180415816,"CA",4194
+"93512","Mono County","California","CA","06","051","06051","City Large",296.0,16019.020791415162,"CA",34
+"93513","Inyo County","California","CA","06","027","06027","Rural Fringe",57.0,2914.6076458752523,"CA",38
+"93518","Kern County","California","CA","06","029","06029","Town Fringe",1327.0,71709.73843058347,"CA",72
+"93523","Kern County","California","CA","06","029","06029","Town Fringe",351.0,18947.987927565395,"CA",95
+"93531","Kern County","California","CA","06","029","06029","Town Fringe",565.0,30523.071763916832,"CA",60
+"93534","Los Angeles County","California","CA","06","037","06037","Town Fringe",9877.0,533669.483568075,"CA",2516
+"93544","Los Angeles County","California","CA","06","037","06037","Rural Fringe",1459.0,78706.10328638503,"CA",97
+"93550","Los Angeles County","California","CA","06","037","06037","Suburb Large",16758.0,905535.6270959086,"CA",3676
+"92220","Riverside County","California","CA","06","065","06065","Suburb Large",12526.0,676669.3427230044,"CA",120
+"92310","San Bernardino County","California","CA","06","071","06071","Town Fringe",239.0,12907.10261569417,"CA",5
+"92313","San Bernardino County","California","CA","06","071","06071","Suburb Large",2741.0,148090.35546613007,"CA",938
+"92679","Orange County","California","CA","06","059","06059","Suburb Large",10037.0,542330.4158283036,"CA",3953
+"92694","Orange County","California","CA","06","059","06059","Suburb Large",4984.0,242881.84,"CA",5244
+"92701","Orange County","California","CA","06","059","06059","City Large",5675.0,336511.89,"CA",570
+"92704","Orange County","California","CA","06","059","06059","City Large",13911.0,981334.21,"CA",1484
+"93552","Los Angeles County","California","CA","06","037","06037","Suburb Large",9635.0,520516.44533869886,"CA",3568
+"93560","Kern County","California","CA","06","029","06029","Town Fringe",5294.0,285937.18980549957,"CA",2560
+"93610","Madera County","California","CA","06","039","06039","City Small",5681.0,306969.3628437291,"CA",1682
+"93615","Tulare County","California","CA","06","107","06107","Town Fringe",765.0,41234.8356807512,"CA",149
+"93616","Fresno County","California","CA","06","019","06019","Town Fringe",515.0,27927.10932260228,"CA",116
+"93618","Tulare County","California","CA","06","107","06107","Town Fringe",6152.0,332440.8383635145,"CA",2656
+"93628","Fresno County","California","CA","06","019","06019","Rural Fringe",1055.0,57157.06237424553,"CA",3
+"93645","Madera County","California","CA","06","039","06039","Rural Fringe",228.0,12342.521797451362,"CA",25
+"93650","Fresno County","California","CA","06","019","06019","Suburb Large",1160.0,43807.44,"CA",170
+"93702","Fresno County","California","CA","06","019","06019","City Large",12215.0,309077.83999999997,"CA",1421
+"93609","Fresno County","California","CA","06","019","06019","Rural Fringe",1076.0,58247.78001341378,"CA",312
+"92225","Riverside County","California","CA","06","065","06065","Town Fringe",5197.0,280682.7364185111,"CA",1233
+"92316","San Bernardino County","California","CA","06","071","06071","Suburb Large",7257.0,392165.1441985245,"CA",1112
+"92320","Riverside County","California","CA","06","065","06065","Suburb Large",2810.0,151665.88195841725,"CA",1877
+"92324","San Bernardino County","California","CA","06","071","06071","Suburb Large",12778.0,690487.9342723001,"CA",295
+"92328","Inyo County","California","CA","06","027","06027","Rural Fringe",210.0,11286.0697518444,"CA",29
+"92332","San Bernardino County","California","CA","06","071","06071","Rural Fringe",1015.0,54624.54057679408,"CA",4
+"92705","Orange County","California","CA","06","059","06059","City Small",11707.0,1009948.2,"CA",2877
+"92707","Orange County","California","CA","06","059","06059","City Large",10136.0,653932.5900000001,"CA",929
+"92780","Orange County","California","CA","06","059","06059","City Small",9942.0,739591.79,"CA",1514
+"92782","Orange County","California","CA","06","059","06059","City Small",4403.0,214801.13,"CA",1645
+"92801","Orange County","California","CA","06","059","06059","Suburb Large",9234.0,499035.0234741785,"CA",4
+"92808","Orange County","California","CA","06","059","06059","City Midsize",3982.0,215062.05231388315,"CA",5
+"92821","Orange County","California","CA","06","059","06059","Suburb Large",9626.0,644056.3500000001,"CA",2110
+"92861","Orange County","California","CA","06","059","06059","City Midsize",1806.0,201249.88,"CA",727
+"93638","Madera County","California","CA","06","039","06039","City Small",9166.0,495358.52448021434,"CA",3614
+"93608","Fresno County","California","CA","06","019","06019","Rural Fringe",513.0,27763.152246814232,"CA",38
+"93611","Fresno County","California","CA","06","019","06019","Suburb Large",14852.0,756371.6799999999,"CA",9342
+"93612","Fresno County","California","CA","06","019","06019","Suburb Large",9937.0,447439.05,"CA",3158
+"93620","Merced County","California","CA","06","047","06047","Town Fringe",2945.0,159154.1180415829,"CA",662
+"93622","Fresno County","California","CA","06","019","06019","Town Fringe",2754.0,148703.10529845752,"CA",789
+"93625","Fresno County","California","CA","06","019","06019","Town Fringe",1123.0,60549.637826961785,"CA",1349
+"93626","Madera County","California","CA","06","039","06039","Rural Fringe",487.0,26397.78001341381,"CA",533
+"93631","Kings County","California","CA","06","031","06031","Town Fringe",4077.0,220451.28772635822,"CA",2301
+"93636","Madera County","California","CA","06","039","06039","Town Fringe",4825.0,260576.86787391035,"CA",6180
+"93640","Fresno County","California","CA","06","019","06019","Rural Fringe",793.0,42923.48759221997,"CA",600
+"92227","Imperial County","California","CA","06","025","06025","Town Fringe",8515.0,460198.3836351443,"CA",2
+"92233","Imperial County","California","CA","06","025","06025","Town Fringe",1377.0,74532.18645204561,"CA",3
+"92346","San Bernardino County","California","CA","06","071","06071","City Small",18198.0,983590.0804828969,"CA",4510
+"92364","San Bernardino County","California","CA","06","071","06071","Rural Fringe",204.0,10977.149564050986,"CA",4
+"93003","Ventura County","California","CA","06","111","06111","City Midsize",11334.0,612351.502347418,"CA",2546
+"92879","Riverside County","California","CA","06","065","06065","Suburb Large",11065.0,570733.48,"CA",2127
+"92843","Orange County","California","CA","06","059","06059","Suburb Large",7626.0,590286.06,"CA",998
+"92806","Orange County","California","CA","06","059","06059","Suburb Large",6908.0,580436.17,"CA",6
+"92807","Orange County","California","CA","06","059","06059","City Midsize",9836.0,683940.8600000001,"CA",30
+"92823","Orange County","California","CA","06","059","06059","Suburb Large",1159.0,76919.62,"CA",388
+"93643","Madera County","California","CA","06","039","06039","Rural Fringe",658.0,35425.52649228706,"CA",294
+"93654","Fresno County","California","CA","06","019","06019","Town Fringe",7122.0,384884.3997317238,"CA",2903
+"93656","Fresno County","California","CA","06","019","06019","Rural Fringe",2109.0,113663.84305835006,"CA",359
+"92231","Imperial County","California","CA","06","025","06025","Suburb Small",6859.0,370674.4533869886,"CA",1
+"92373","Riverside County","California","CA","06","065","06065","City Small",10836.0,585620.7176391688,"CA",2690
+"92347","San Bernardino County","California","CA","06","071","06071","Town Fringe",2248.0,121412.83031522477,"CA",32
+"92344","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",4697.0,253768.54460093894,"CA",2205
+"92345","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",27082.0,1463455.7209926222,"CA",7183
+"92831","Orange County","California","CA","06","059","06059","Suburb Large",6674.0,519051.57,"CA",1182
+"92835","Orange County","California","CA","06","059","06059","Suburb Large",6804.0,513419.32999999996,"CA",1750
+"92841","Orange County","California","CA","06","059","06059","Suburb Large",7589.0,621266.0700000001,"CA",1201
+"92844","Orange County","California","CA","06","059","06059","Suburb Large",3661.0,322851.38,"CA",486
+"92845","Orange County","California","CA","06","059","06059","Suburb Large",4939.0,367819.80000000005,"CA",879
+"92860","Riverside County","California","CA","06","065","06065","Suburb Large",10919.0,687390.42,"CA",2395
+"92865","Orange County","California","CA","06","059","06059","City Midsize",5043.0,384828.11,"CA",994
+"93673","Tulare County","California","CA","06","107","06107","Town Fringe",104.0,5655.077129443331,"CA",31
+"93701","Fresno County","California","CA","06","019","06019","City Large",2794.0,92190.16,"CA",234
+"93705","Fresno County","California","CA","06","019","06019","City Large",10321.0,398155.53,"CA",2364
+"93706","Fresno County","California","CA","06","019","06019","City Large",8591.0,464429.73843058344,"CA",1798
+"93722","Fresno County","California","CA","06","019","06019","City Large",23721.0,1013681.81,"CA",9250
+"93725","Fresno County","California","CA","06","019","06019","Town Fringe",6401.0,345830.5432595573,"CA",1647
+"93925","Monterey County","California","CA","06","053","06053","Town Fringe",206.0,10972.515090543264,"CA",54
+"93927","Monterey County","California","CA","06","053","06053","Suburb Midsize",3418.0,184659.40308517782,"CA",1168
+"93955","Monterey County","California","CA","06","053","06053","Suburb Midsize",6978.0,377120.5969148223,"CA",1701
+"94024","Santa Clara County","California","CA","06","085","06085","City Small",7153.0,386515.15761234076,"CA",3021
+"94038","San Mateo County","California","CA","06","081","06081","Town Fringe",823.0,44467.632461435285,"CA",211
+"94043","Santa Clara County","California","CA","06","085","06085","City Small",4090.0,221078.85311871232,"CA",974
+"94061","San Mateo County","California","CA","06","081","06081","City Small",7975.0,430948.9805499666,"CA",1844
+"92234","Riverside County","California","CA","06","065","06065","Suburb Large",13001.0,702478.4574111331,"CA",6912
+"92240","Riverside County","California","CA","06","065","06065","Suburb Large",10778.0,582614.4064386324,"CA",4447
+"92242","San Bernardino County","California","CA","06","071","06071","Rural Fringe",300.0,16197.793427230055,"CA",1
+"92352","San Bernardino County","California","CA","06","071","06071","Rural Fringe",758.0,40916.19047619048,"CA",245
+"92354","San Bernardino County","California","CA","06","071","06071","City Small",3006.0,162266.49228705573,"CA",1440
+"92881","Riverside County","California","CA","06","065","06065","Suburb Large",9360.0,505568.6921529176,"CA",3084
+"92882","Riverside County","California","CA","06","065","06065","Suburb Large",15609.0,843442.3004694829,"CA",4266
+"92883","Riverside County","California","CA","06","065","06065","Suburb Large",6803.0,367514.3661971831,"CA",5847
+"92887","Orange County","California","CA","06","059","06059","Suburb Large",5987.0,435962.53,"CA",1643
+"93001","Ventura County","California","CA","06","111","06111","City Midsize",8711.0,470726.740442656,"CA",1023
+"93004","Ventura County","California","CA","06","111","06111","City Midsize",6969.0,376426.32461435243,"CA",1866
+"93010","Ventura County","California","CA","06","111","06111","Town Fringe",11072.0,598291.1535881959,"CA",3208
+"93021","Ventura County","California","CA","06","111","06111","Suburb Midsize",8428.0,455368.6384976526,"CA",2483
+"93060","Ventura County","California","CA","06","111","06111","City Midsize",7455.0,402982.97116029484,"CA",1382
+"93926","Monterey County","California","CA","06","053","06053","Town Fringe",848.0,45842.72971160295,"CA",520
+"93930","Monterey County","California","CA","06","053","06053","Town Fringe",2369.0,128032.65593561366,"CA",1019
+"93710","Fresno County","California","CA","06","019","06019","City Large",7573.0,348825.69999999995,"CA",2996
+"93720","Fresno County","California","CA","06","019","06019","Suburb Large",13890.0,626146.0,"CA",6342
+"93723","Fresno County","California","CA","06","019","06019","City Large",4051.0,218955.76794097936,"CA",2986
+"93726","Fresno County","California","CA","06","019","06019","City Large",10163.0,401867.52,"CA",2720
+"93727","Fresno County","California","CA","06","019","06019","City Large",18689.0,874037.98,"CA",12805
+"93905","Monterey County","California","CA","06","053","06053","Suburb Midsize",7458.0,403146.92823608307,"CA",1536
+"93906","Monterey County","California","CA","06","053","06053","Suburb Midsize",11163.0,603246.411804158,"CA",1995
+"93908","Monterey County","California","CA","06","053","06053","Town Fringe",7481.0,404396.51240778004,"CA",1205
+"93920","Monterey County","California","CA","06","053","06053","Rural Fringe",268.0,14475.33199195171,"CA",25
+"93924","Monterey County","California","CA","06","053","06053","Suburb Midsize",2097.0,113311.38832997989,"CA",730
+"93940","Monterey County","California","CA","06","053","06053","Suburb Midsize",7543.0,407668.20925553306,"CA",1235
+"92253","Riverside County","California","CA","06","065","06065","Suburb Large",18700.0,1010451.4688128768,"CA",3
+"92359","San Bernardino County","California","CA","06","071","06071","City Small",1306.0,70537.49832327294,"CA",636
+"92363","San Bernardino County","California","CA","06","071","06071","Rural Fringe",1063.0,57523.87659289067,"CA",119
+"92371","San Bernardino County","California","CA","06","071","06071","Rural Fringe",5195.0,280576.6733735748,"CA",1658
+"92376","San Bernardino County","California","CA","06","071","06071","Town Fringe",16929.0,914688.8866532524,"CA",4285
+"92391","San Bernardino County","California","CA","06","071","06071","Rural Fringe",103.0,5467.035546613017,"CA",34
+"93101","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",5152.0,278482.30717639177,"CA",489
+"93103","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",3448.0,186295.25150905424,"CA",705
+"93111","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",4114.0,222116.3112005365,"CA",1260
+"93204","Kings County","California","CA","06","031","06031","Town Fringe",1743.0,94136.91482226699,"CA",579
+"93030","Ventura County","California","CA","06","111","06111","City Midsize",11248.0,771896.47,"CA",1128
+"93105","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",10122.0,546605.7612340709,"CA",1538
+"93108","Santa Barbara County","California","CA","06","083","06083","Suburb Midsize",2980.0,161002.09255533188,"CA",900
+"93210","Fresno County","California","CA","06","019","06019","Town Fringe",4212.0,227462.46814218655,"CA",1389
+"93033","Ventura County","California","CA","06","111","06111","City Midsize",12715.0,686985.5734406434,"CA",1200
+"93036","Ventura County","California","CA","06","111","06111","City Midsize",9684.0,647471.1900000001,"CA",1236
+"94010","San Mateo County","California","CA","06","081","06081","Town Fringe",10554.0,570571.0798122068,"CA",2513
+"94014","San Mateo County","California","CA","06","081","06081","City Small",6371.0,344387.37089201895,"CA",717
+"94015","San Mateo County","California","CA","06","081","06081","City Small",13235.0,715148.8933601606,"CA",947
+"94022","Santa Clara County","California","CA","06","085","06085","City Small",6089.0,328875.4929577466,"CA",2536
+"94027","San Mateo County","California","CA","06","081","06081","City Small",2043.0,110411.59624413148,"CA",735
+"94030","San Mateo County","California","CA","06","081","06081","City Small",5967.0,322462.7028839706,"CA",864
+"94040","Santa Clara County","California","CA","06","085","06085","City Small",6247.0,337420.6371562709,"CA",1515
+"94060","San Mateo County","California","CA","06","081","06081","Rural Fringe",454.0,24612.334004024135,"CA",43
+"92251","Imperial County","California","CA","06","025","06025","Suburb Small",3562.0,192374.58081824283,"CA",1
+"92407","San Bernardino County","California","CA","06","071","06071","City Midsize",18808.0,1016472.904091214,"CA",5437
+"92392","San Bernardino County","California","CA","06","071","06071","Rural Fringe",14356.0,775900.9322602281,"CA",7656
+"93041","Ventura County","California","CA","06","111","06111","City Midsize",3737.0,201933.09859154926,"CA",263
+"93063","Ventura County","California","CA","06","111","06111","Suburb Midsize",15037.0,812518.6049631125,"CA",4479
+"93117","Santa Barbara County","California","CA","06","083","06083","Suburb Small",7491.0,404917.5586854459,"CA",1966
+"93201","Tulare County","California","CA","06","107","06107","Rural Fringe",35.0,1747.0020120724341,"CA",36
+"93206","Kern County","California","CA","06","029","06029","Suburb Small",682.0,36896.961770623755,"CA",91
+"94065","San Mateo County","California","CA","06","081","06081","City Small",2660.0,143762.20657276994,"CA",434
+"94114","San Francisco County","California","CA","06","075","06075","City Large",4384.0,236948.27632461433,"CA",1196
+"94121","San Francisco County","California","CA","06","075","06075","City Large",4322.0,233450.54996646557,"CA",601
+"94123","San Francisco County","California","CA","06","075","06075","City Large",1996.0,107767.46478873242,"CA",287
+"94304","Santa Clara County","California","CA","06","085","06085","City Small",590.0,32124.654594232044,"CA",1
+"94305","Santa Clara County","California","CA","06","085","06085","City Small",1354.0,73056.11670020128,"CA",243
+"94401","San Mateo County","California","CA","06","081","06081","Town Fringe",5470.0,295548.51106639835,"CA",663
+"94507","Contra Costa County","California","CA","06","013","06013","Suburb Large",4235.0,228765.31187122737,"CA",2137
+"94503","Napa County","California","CA","06","055","06055","City Small",4654.0,251515.3118712275,"CA",1870
+"94066","San Mateo County","California","CA","06","081","06081","Town Fringe",10121.0,546846.6063044935,"CA",1200
+"94131","San Francisco County","California","CA","06","075","06075","City Large",4393.0,237498.49765258218,"CA",1170
+"94063","San Mateo County","California","CA","06","081","06081","City Small",4373.0,236388.78604963113,"CA",542
+"94070","San Mateo County","California","CA","06","081","06081","Town Fringe",8081.0,436604.0576794098,"CA",2538
+"94074","San Mateo County","California","CA","06","081","06081","Rural Fringe",34.0,1679.3829644533882,"CA",10
+"94085","Santa Clara County","California","CA","06","085","06085","City Midsize",3774.0,203723.17907444664,"CA",565
+"92258","Riverside County","California","CA","06","065","06065","Suburb Large",71.0,3676.955063715628,"CA",15
+"92260","Riverside County","California","CA","06","065","06065","Suburb Large",10667.0,576501.267605634,"CA",4815
+"92394","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",6308.0,340687.24346076476,"CA",3607
+"92395","San Bernardino County","California","CA","06","071","06071","Suburb Midsize",11179.0,604288.5043594901,"CA",2936
+"92405","San Bernardino County","California","CA","06","071","06071","City Midsize",9261.0,326265.51,"CA",1130
+"92408","San Bernardino County","California","CA","06","071","06071","City Midsize",3439.0,185711.22065727707,"CA",537
+"92410","San Bernardino County","California","CA","06","071","06071","City Midsize",12298.0,592667.8400000001,"CA",1136
+"93215","Kern County","California","CA","06","029","06029","Town Fringe",8416.0,454562.7565392354,"CA",2932
+"93219","Tulare County","California","CA","06","107","06107","Rural Fringe",1745.0,94179.99329309196,"CA",321
+"93221","Tulare County","California","CA","06","107","06107","Suburb Midsize",4892.0,264369.1549295775,"CA",1533
+"93230","Kings County","California","CA","06","031","06031","Town Fringe",18922.0,1022509.1549295776,"CA",8756
+"93241","Kern County","California","CA","06","029","06029","Rural Fringe",1572.0,84800.24815560033,"CA",419
+"93247","Tulare County","California","CA","06","107","06107","Town Fringe",3611.0,195062.2468142188,"CA",1189
+"94086","Santa Clara County","California","CA","06","085","06085","City Midsize",6654.0,359692.66934943,"CA",1324
+"94089","Santa Clara County","California","CA","06","085","06085","City Midsize",2241.0,120939.95305164327,"CA",358
+"94118","San Francisco County","California","CA","06","075","06075","City Large",3204.0,173069.50368879945,"CA",564
+"92264","Riverside County","California","CA","06","065","06065","Suburb Large",4869.0,263061.67672702885,"CA",3576
+"92503","Riverside County","California","CA","06","065","06065","City Large",16946.0,915692.5352112668,"CA",2855
+"92504","Riverside County","California","CA","06","065","06065","City Large",15871.0,868218.8300000001,"CA",1165
+"92506","Riverside County","California","CA","06","065","06065","City Large",15852.0,802739.78,"CA",152
+"92509","Riverside County","California","CA","06","065","06065","Suburb Large",16872.0,911846.5325285043,"CA",5607
+"92563","Riverside County","California","CA","06","065","06065","Rural Fringe",12668.0,684558.2025486256,"CA",9616
+"92582","Riverside County","California","CA","06","065","06065","Suburb Midsize",2975.0,160900.66398390342,"CA",2780
+"92518","Riverside County","California","CA","06","065","06065","Suburb Large",176.0,9635.405767940974,"CA",1
+"93280","Kern County","California","CA","06","029","06029","Town Fringe",4813.0,259934.94299128116,"CA",1975
+"93252","Ventura County","California","CA","06","111","06111","Suburb Small",1656.0,89528.56472166335,"CA",62
+"93270","Tulare County","California","CA","06","107","06107","City Small",846.0,45510.181086519115,"CA",261
+"93272","Tulare County","California","CA","06","107","06107","Town Fringe",1359.0,73466.00938967132,"CA",100
+"93242","Fresno County","California","CA","06","019","06019","Rural Fringe",842.0,45389.302481556,"CA",154
+"93245","Kings County","California","CA","06","031","06031","Rural Fringe",7626.0,411986.63313212624,"CA",4217
+"94116","San Francisco County","California","CA","06","075","06075","City Large",7213.0,389608.08182427956,"CA",1036
+"94122","San Francisco County","California","CA","06","075","06075","City Large",6841.0,369545.74782025535,"CA",984
+"92507","Riverside County","California","CA","06","065","06065","City Large",9811.0,530113.4071093225,"CA",2895
+"92508","Riverside County","California","CA","06","065","06065","City Large",9344.0,504695.19114688114,"CA",582
+"92530","Riverside County","California","CA","06","065","06065","Suburb Midsize",12459.0,673407.3708920181,"CA",6526
+"92536","Riverside County","California","CA","06","065","06065","City Small",1279.0,69171.67002012076,"CA",57
+"92544","Riverside County","California","CA","06","065","06065","City Small",14041.0,758699.9463447345,"CA",3971
+"92545","Riverside County","California","CA","06","065","06065","City Small",8068.0,435909.3293091887,"CA",4495
+"92548","Riverside County","California","CA","06","065","06065","City Small",436.0,23421.099932930912,"CA",1054
+"93250","Kern County","California","CA","06","029","06029","Town Fringe",3455.0,186642.61569416488,"CA",1183
+"93256","Tulare County","California","CA","06","107","06107","Rural Fringe",967.0,52322.68276324612,"CA",207
+"93260","Tulare County","California","CA","06","107","06107","City Small",87.0,4608.350100603625,"CA",13
+"93265","Tulare County","California","CA","06","107","06107","City Small",989.0,53403.67538564721,"CA",446
+"94124","San Francisco County","California","CA","06","075","06075","City Large",4648.0,251071.6096579475,"CA",788
+"92551","Riverside County","California","CA","06","065","06065","Rural Fringe",7079.0,382486.20389000676,"CA",1968
+"92555","Riverside County","California","CA","06","065","06065","Suburb Midsize",9398.0,507879.3628437291,"CA",2440
+"92557","Riverside County","California","CA","06","065","06065","Suburb Large",12268.0,662960.9926224013,"CA",4280
+"92567","Riverside County","California","CA","06","065","06065","Suburb Midsize",3117.0,168186.9550637157,"CA",934
+"92571","Riverside County","California","CA","06","065","06065","Rural Fringe",11989.0,647839.5573440643,"CA",4601
+"92583","Riverside County","California","CA","06","065","06065","Suburb Midsize",7649.0,413265.39235412487,"CA",2733
+"93267","Tulare County","California","CA","06","107","06107","City Small",1402.0,75642.35412474847,"CA",299
+"93268","Kern County","California","CA","06","029","06029","Rural Fringe",4545.0,245614.29912810196,"CA",1474
+"93274","Tulare County","California","CA","06","107","06107","City Midsize",18956.0,1024381.2139503682,"CA",8218
+"93277","Tulare County","California","CA","06","107","06107","City Midsize",14323.0,774082.1327967804,"CA",5296
+"93285","Kern County","California","CA","06","029","06029","City Small",189.0,10219.436619718304,"CA",144
+"93286","Tulare County","California","CA","06","107","06107","City Midsize",2147.0,116037.49832327299,"CA",875
+"94127","San Francisco County","California","CA","06","075","06075","City Large",6092.0,329183.9570757884,"CA",970
+"94133","San Francisco County","California","CA","06","075","06075","City Large",464.0,24998.59825620389,"CA",91
+"92277","San Bernardino County","California","CA","06","071","06071","Rural Fringe",6857.0,370384.9832327298,"CA",2163
+"92284","San Bernardino County","California","CA","06","071","06071","Rural Fringe",9270.0,501042.3205902079,"CA",3219
+"92584","Riverside County","California","CA","06","065","06065","Suburb Midsize",11700.0,632105.3722334001,"CA",13193
+"92586","Riverside County","California","CA","06","065","06065","Suburb Midsize",7624.0,411875.9356136821,"CA",3218
+"92590","Riverside County","California","CA","06","065","06065","Rural Fringe",2135.0,115275.15090543259,"CA",505
+"92625","Orange County","California","CA","06","059","06059","City Midsize",5088.0,359077.8,"CA",590
+"92626","Orange County","California","CA","06","059","06059","City Midsize",10381.0,920879.2,"CA",1830
+"92648","Orange County","California","CA","06","059","06059","Suburb Large",10453.0,564872.9242119386,"CA",1131
+"95045","San Benito County","California","CA","06","069","06069","Rural Fringe",998.0,53804.299128101935,"CA",294
+"95046","Santa Clara County","California","CA","06","085","06085","Suburb Small",1525.0,82281.62977867198,"CA",505
+"95110","Santa Clara County","California","CA","06","085","06085","City Large",3267.0,176375.01006036226,"CA",390
+"95111","Santa Clara County","California","CA","06","085","06085","City Large",8520.0,460121.4956405093,"CA",1817
+"95121","Santa Clara County","California","CA","06","085","06085","City Large",7539.0,407224.5070422538,"CA",2057
+"95129","Santa Clara County","California","CA","06","085","06085","City Large",8947.0,483214.2253521125,"CA",2016
+"95135","Santa Clara County","California","CA","06","085","06085","Suburb Small",4530.0,244769.9731723677,"CA",2148
+"95222","Calaveras County","California","CA","06","009","06009","Rural Fringe",2332.0,125875.76123407116,"CA",793
+"95223","Alpine County","California","CA","06","003","06003","Rural Fringe",3549.0,191853.53454057692,"CA",154
+"95064","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",140.0,7527.13615023474,"CA",37
+"95131","Santa Clara County","California","CA","06","085","06085","City Midsize",5204.0,281107.44466800796,"CA",936
+"95569","Humboldt County","California","CA","06","023","06023","Rural Fringe",527.0,28520.865191146884,"CA",5
+"95589","Humboldt County","California","CA","06","023","06023","Rural Fringe",442.0,23797.183098591566,"CA",15
+"95603","Placer County","California","CA","06","061","06061","Town Fringe",7905.0,427180.77800134144,"CA",3494
+"95605","Sacramento County","California","CA","06","067","06067","Suburb Large",3782.0,155693.63,"CA",860
+"95820","Sacramento County","California","CA","06","067","06067","City Large",13024.0,321712.43999999994,"CA",1
+"95821","Sacramento County","California","CA","06","067","06067","Suburb Large",8621.0,465684.8692152922,"CA",1
+"94538","Alameda County","California","CA","06","001","06001","City Midsize",12064.0,651820.3420523135,"CA",2943
+"95422","Lake County","California","CA","06","033","06033","Town Fringe",4088.0,220885.72099262246,"CA",790
+"95423","Lake County","California","CA","06","033","06033","Town Fringe",3268.0,176505.15761234073,"CA",351
+"95386","Stanislaus County","California","CA","06","099","06099","Town Fringe",1359.0,73466.00938967132,"CA",2
+"95391","Alameda County","California","CA","06","001","06001","Suburb Small",1517.0,81818.47753185782,"CA",8
+"95436","Sonoma County","California","CA","06","097","06097","Suburb Large",2055.0,110966.452045607,"CA",334
+"95360","Stanislaus County","California","CA","06","099","06099","Town Fringe",2947.0,159245.82159624418,"CA",1383
+"95361","Stanislaus County","California","CA","06","099","06099","Town Fringe",9881.0,533804.7216633129,"CA",3518
+"95612","Yolo County","California","CA","06","113","06113","Rural Fringe",776.0,42107.88061703555,"CA",65
+"95614","El Dorado County","California","CA","06","017","06017","Rural Fringe",637.0,34397.79342723004,"CA",718
+"95615","Sacramento County","California","CA","06","067","06067","Rural Fringe",88.0,4733.407109322605,"CA",1
+"95616","Yolo County","California","CA","06","113","06113","Suburb Small",7715.0,416835.82830315223,"CA",4465
+"95060","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",11156.0,602975.9356136825,"CA",3382
+"95065","Santa Cruz County","California","CA","06","087","06087","Suburb Midsize",2640.0,142478.81287726347,"CA",714
+"95066","Santa Cruz County","California","CA","06","087","06087","Suburb Midsize",3383.0,182849.8725687458,"CA",1408
+"95112","Santa Clara County","California","CA","06","085","06085","City Large",7699.0,415996.13682092587,"CA",1113
+"95113","Santa Clara County","California","CA","06","085","06085","City Large",380.0,20650.999329309194,"CA",3
+"95116","Santa Clara County","California","CA","06","085","06085","City Large",6936.0,374708.49765258183,"CA",953
+"95117","Santa Clara County","California","CA","06","085","06085","City Large",4235.0,228881.09993293099,"CA",1140
+"95119","Santa Clara County","California","CA","06","085","06085","Suburb Small",2413.0,130319.69818913474,"CA",1143
+"95124","Santa Clara County","California","CA","06","085","06085","City Large",13691.0,739882.1059691489,"CA",4482
+"94542","Alameda County","California","CA","06","001","06001","City Midsize",2593.0,140042.17303822943,"CA",1514
+"94544","Alameda County","California","CA","06","001","06001","City Midsize",12522.0,676317.3440643856,"CA",3208
+"95625","Solano County","California","CA","06","095","06095","Suburb Small",311.0,16704.480214621046,"CA",20
+"95626","Placer County","California","CA","06","061","06061","Suburb Large",2178.0,117750.23474178406,"CA",96
+"95627","Yolo County","California","CA","06","113","06113","Rural Fringe",655.0,35391.716968477536,"CA",344
+"95633","El Dorado County","California","CA","06","017","06017","Rural Fringe",291.0,15661.93158953722,"CA",299
+"95125","Santa Clara County","California","CA","06","085","06085","City Large",13688.0,739694.0643863184,"CA",3784
+"95126","Santa Clara County","California","CA","06","085","06085","City Large",5013.0,270830.1140174384,"CA",820
+"95127","Santa Clara County","California","CA","06","085","06085","City Small",13589.0,734314.0979208577,"CA",3082
+"95130","Santa Clara County","California","CA","06","085","06085","City Large",3803.0,205508.62508383626,"CA",922
+"95132","Santa Clara County","California","CA","06","085","06085","City Small",9441.0,509939.91951710253,"CA",2381
+"95133","Santa Clara County","California","CA","06","085","06085","City Large",4915.0,265532.1260898726,"CA",973
+"94547","Contra Costa County","California","CA","06","013","06013","Suburb Large",4854.0,262395.6673373575,"CA",1682
+"94548","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",224.0,11956.713615023473,"CA",74
+"95364","Tuolumne County","California","CA","06","109","06109","City Large",3266.0,176375.01006036226,"CA",4
+"95366","San Joaquin County","California","CA","06","077","06077","Suburb Large",4786.0,258709.44332662647,"CA",1444
+"95635","El Dorado County","California","CA","06","017","06017","Rural Fringe",191.0,10219.43661971832,"CA",105
+"95637","Yolo County","California","CA","06","113","06113","Rural Fringe",297.0,16106.089872568755,"CA",40
+"95640","Amador County","California","CA","06","005","06005","Town Fringe",3072.0,165986.52582159624,"CA",1781
+"95677","Placer County","California","CA","06","061","06061","Suburb Large",6475.0,350028.0885311873,"CA",4593
+"95688","Solano County","California","CA","06","095","06095","Suburb Small",10230.0,552839.3226022797,"CA",5394
+"95689","Amador County","California","CA","06","005","06005","Town Fringe",875.0,47420.22803487591,"CA",148
+"95674","Sutter County","California","CA","06","101","06101","Town Fringe",92.0,4955.258215962445,"CA",68
+"95134","Santa Clara County","California","CA","06","085","06085","City Midsize",860.0,46441.1200536553,"CA",30
+"95202","San Joaquin County","California","CA","06","077","06077","City Large",785.0,38869.69,"CA",59
+"95204","San Joaquin County","California","CA","06","077","06077","City Large",10775.0,366526.24000000005,"CA",2166
+"95205","San Joaquin County","California","CA","06","077","06077","City Large",12391.0,434243.94,"CA",1773
+"95206","San Joaquin County","California","CA","06","077","06077","Suburb Small",14676.0,793314.500335346,"CA",5422
+"95207","San Joaquin County","California","CA","06","077","06077","City Large",11662.0,546915.49,"CA",2630
+"94551","Alameda County","California","CA","06","001","06001","Suburb Small",10303.0,556704.319248826,"CA",3329
+"94553","Contra Costa County","California","CA","06","013","06013","Suburb Large",15432.0,833917.5922199868,"CA",3933
+"95367","Stanislaus County","California","CA","06","099","06099","Suburb Large",4727.0,255466.92152917496,"CA",1708
+"95370","Tuolumne County","California","CA","06","109","06109","Rural Fringe",7011.0,378766.1703554661,"CA",2894
+"95379","Tuolumne County","California","CA","06","109","06109","Rural Fringe",1119.0,60385.68075117374,"CA",362
+"95383","Tuolumne County","California","CA","06","109","06109","Rural Fringe",202.0,10861.36150234742,"CA",237
+"95385","Stanislaus County","California","CA","06","099","06099","Town Fringe",406.0,21857.505030181077,"CA",8
+"95672","El Dorado County","California","CA","06","017","06017","Rural Fringe",1910.0,103121.1267605634,"CA",1072
+"95678","Placer County","California","CA","06","061","06061","Suburb Large",10322.0,557534.2857142851,"CA",7
+"95690","Sacramento County","California","CA","06","067","06067","Rural Fringe",697.0,37606.505700871916,"CA",106
+"95642","Amador County","California","CA","06","005","06005","Town Fringe",2168.0,117152.30046948354,"CA",928
+"95645","Sutter County","California","CA","06","101","06101","City Small",324.0,17331.589537223324,"CA",114
+"95650","Placer County","California","CA","06","061","06061","Suburb Large",4651.0,251380.07377598938,"CA",2432
+"95653","Yolo County","California","CA","06","113","06113","Rural Fringe",566.0,30576.331321260917,"CA",40
+"95210","San Joaquin County","California","CA","06","077","06077","Suburb Small",9639.0,436931.94000000006,"CA",2161
+"95215","San Joaquin County","California","CA","06","077","06077","Town Fringe",6581.0,355471.03957075794,"CA",1622
+"95219","San Joaquin County","California","CA","06","077","06077","Suburb Small",7833.0,423335.23138832994,"CA",3580
+"95224","Calaveras County","California","CA","06","009","06009","Rural Fringe",41.0,1988.3031522468143,"CA",28
+"95230","Stanislaus County","California","CA","06","099","06099","Rural Fringe",1825.0,98411.80415828308,"CA",35
+"94559","Napa County","California","CA","06","055","06055","City Small",6463.0,349145.3185781354,"CA",1390
+"94565","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",18070.0,976574.7216633128,"CA",6680
+"94572","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",1753.0,94783.01810865199,"CA",455
+"94577","Alameda County","California","CA","06","001","06001","City Small",12231.0,660992.5955734407,"CA",1553
+"94585","Solano County","California","CA","06","095","06095","City Midsize",7377.0,398592.29376257583,"CA",2547
+"94589","Solano County","California","CA","06","095","06095","City Midsize",8078.0,436468.81958417164,"CA",1422
+"94607","Alameda County","California","CA","06","001","06001","City Large",2412.0,130165.46613011396,"CA",781
+"94611","Alameda County","California","CA","06","001","06001","City Large",9326.0,503865.2246814224,"CA",3115
+"94704","Alameda County","California","CA","06","001","06001","City Midsize",1651.0,89239.09456740443,"CA",188
+"94709","Alameda County","California","CA","06","001","06001","City Midsize",1492.0,80645.78135479553,"CA",302
+"94801","Contra Costa County","California","CA","06","013","06013","Suburb Large",6277.0,339248.70556673367,"CA",1200
+"94805","Contra Costa County","California","CA","06","013","06013","Suburb Large",5122.0,276581.5291750503,"CA",749
+"94566","Alameda County","California","CA","06","001","06001","City Small",8846.0,477800.4493628437,"CA",4605
+"95387","Stanislaus County","California","CA","06","099","06099","Town Fringe",218.0,11541.730382293772,"CA",12
+"95389","Mariposa County","California","CA","06","043","06043","Rural Fringe",572.0,30928.32997987928,"CA",15
+"95661","Placer County","California","CA","06","061","06061","Suburb Large",8297.0,448242.1260898728,"CA",61
+"95664","El Dorado County","California","CA","06","017","06017","Rural Fringe",1008.0,54383.239436619726,"CA",265
+"95665","Amador County","California","CA","06","005","06005","Town Fringe",1236.0,66576.16364855804,"CA",529
+"95666","Amador County","California","CA","06","005","06005","Town Fringe",3085.0,166681.25419181742,"CA",378
+"95252","Calaveras County","California","CA","06","009","06009","Rural Fringe",4328.0,233947.05566733752,"CA",2045
+"95303","Merced County","California","CA","06","047","06047","Suburb Small",541.0,29235.043594902756,"CA",6
+"95322","Merced County","California","CA","06","047","06047","Town Fringe",1636.0,88240.53655264922,"CA",821
+"95337","San Joaquin County","California","CA","06","077","06077","Suburb Small",8492.0,458808.92689470144,"CA",9316
+"95251","Calaveras County","California","CA","06","009","06009","Rural Fringe",232.0,12472.669349429914,"CA",82
+"95240","San Joaquin County","California","CA","06","077","06077","Suburb Small",10418.0,562952.6961770619,"CA",649
+"95247","Calaveras County","California","CA","06","009","06009","Rural Fringe",2029.0,109620.07377598915,"CA",572
+"95321","Tuolumne County","California","CA","06","109","06109","Rural Fringe",4603.0,248649.3293091885,"CA",568
+"95236","San Joaquin County","California","CA","06","077","06077","Rural Fringe",1373.0,74132.01877934276,"CA",490
+"95237","San Joaquin County","California","CA","06","077","06077","Suburb Small",780.0,42194.94969818914,"CA",366
+"94567","Napa County","California","CA","06","055","06055","Town Fringe",410.0,22040.912139503682,"CA",116
+"94568","Alameda County","California","CA","06","001","06001","Suburb Large",7356.0,397660.89872568735,"CA",7299
+"94574","Napa County","California","CA","06","055","06055","Town Fringe",3451.0,186439.75855130787,"CA",705
+"94578","Alameda County","California","CA","06","001","06001","City Small",7606.0,410862.56203889963,"CA",876
+"94579","Alameda County","California","CA","06","001","06001","Suburb Large",5596.0,302525.4258886654,"CA",711
+"94580","Alameda County","California","CA","06","001","06001","Suburb Large",8430.0,455498.786049631,"CA",894
+"95403","Sonoma County","California","CA","06","097","06097","Suburb Large",9586.0,517843.5949027499,"CA",3126
+"95410","Mendocino County","California","CA","06","045","06045","Rural Fringe",276.0,14957.47820254863,"CA",60
+"95412","Sonoma County","California","CA","06","097","06097","Rural Fringe",722.0,38947.79342723005,"CA",10
+"95420","Mendocino County","California","CA","06","045","06045","Rural Fringe",44.0,2046.1971830985926,"CA",24
+"95421","Sonoma County","California","CA","06","097","06097","Rural Fringe",1319.0,71169.69818913488,"CA",42
+"95425","Sonoma County","California","CA","06","097","06097","Town Fringe",2107.0,113745.82159624415,"CA",892
+"95427","Mendocino County","California","CA","06","045","06045","Rural Fringe",233.0,12588.45741113347,"CA",6
+"95428","Mendocino County","California","CA","06","045","06045","Rural Fringe",532.0,28786.250838363507,"CA",92
+"95667","El Dorado County","California","CA","06","017","06017","Rural Fringe",11102.0,599979.8054996646,"CA",4420
+"95668","Sutter County","California","CA","06","101","06101","Suburb Large",854.0,46300.79141515762,"CA",71
+"95669","Amador County","California","CA","06","005","06005","Town Fringe",1034.0,55772.69617706234,"CA",406
+"95673","Sacramento County","California","CA","06","067","06067","Suburb Large",6484.0,240307.77999999997,"CA",1
+"95242","San Joaquin County","California","CA","06","077","06077","Suburb Small",8690.0,469443.3467471496,"CA",258
+"95246","Calaveras County","California","CA","06","009","06009","Rural Fringe",1867.0,100828.99396378268,"CA",148
+"95255","Calaveras County","California","CA","06","009","06009","Rural Fringe",1465.0,79097.00201207248,"CA",111
+"95257","Calaveras County","California","CA","06","009","06009","Rural Fringe",345.0,18528.37022132797,"CA",20
+"94582","Contra Costa County","California","CA","06","013","06013","Suburb Large",6720.0,363075.063715627,"CA",4143
+"94583","Contra Costa County","California","CA","06","013","06013","Suburb Large",11109.0,600221.1066398389,"CA",4471
+"94591","Solano County","California","CA","06","095","06095","City Midsize",14935.0,806931.1468812876,"CA",3640
+"94595","Contra Costa County","California","CA","06","013","06013","Suburb Large",2448.0,132191.75720992632,"CA",1122
+"94601","Alameda County","California","CA","06","001","06001","City Large",7755.0,418997.3574782029,"CA",736
+"94602","Alameda County","California","CA","06","001","06001","City Large",8093.0,437371.0395707582,"CA",1846
+"95432","Mendocino County","California","CA","06","045","06045","Rural Fringe",291.0,15661.93158953722,"CA",18
+"95683","Sacramento County","California","CA","06","067","06067","Suburb Large",1763.0,95337.87391012746,"CA",1
+"95258","San Joaquin County","California","CA","06","077","06077","Suburb Small",512.0,27657.089201877927,"CA",375
+"95301","Merced County","California","CA","06","047","06047","Rural Fringe",9970.0,538600.6572769952,"CA",3075
+"95304","San Joaquin County","California","CA","06","077","06077","Suburb Small",5755.0,310993.68209255533,"CA",1543
+"95307","Stanislaus County","California","CA","06","099","06099","Suburb Large",10018.0,541346.2173038229,"CA",1
+"95310","Tuolumne County","California","CA","06","109","06109","Rural Fringe",662.0,35633.01810865191,"CA",201
+"94603","Alameda County","California","CA","06","001","06001","City Large",6531.0,352850.99262240133,"CA",684
+"94605","Alameda County","California","CA","06","001","06001","City Large",10917.0,589852.5285043599,"CA",2111
+"94608","Alameda County","California","CA","06","001","06001","City Large",4281.0,231308.0147551978,"CA",804
+"94609","Alameda County","California","CA","06","001","06001","City Large",4223.0,228017.78001341398,"CA",761
+"94618","Alameda County","California","CA","06","001","06001","City Large",4440.0,239997.66599597578,"CA",1602
+"95439","Sonoma County","California","CA","06","097","06097","Suburb Large",452.0,24612.33400402414,"CA",39
+"95467","Lake County","California","CA","06","033","06033","Rural Fringe",70.0,3667.23004694836,"CA",775
+"95503","Humboldt County","California","CA","06","023","06023","Town Fringe",7341.0,396532.1931589537,"CA",825
+"95691","Yolo County","California","CA","06","113","06113","Suburb Large",10800.0,583700.0335345403,"CA",4249
+"94621","Alameda County","California","CA","06","001","06001","City Large",6426.0,346993.5144198526,"CA",409
+"94702","Alameda County","California","CA","06","001","06001","City Midsize",5048.0,272716.53252850444,"CA",1015
+"94706","Alameda County","California","CA","06","001","06001","Suburb Large",4956.0,267741.8242790074,"CA",981
+"94708","Alameda County","California","CA","06","001","06001","Suburb Large",4437.0,239641.03286384983,"CA",1350
+"94803","Contra Costa County","California","CA","06","013","06013","Suburb Large",6138.0,331630.32193158945,"CA",1729
+"94804","Contra Costa County","California","CA","06","013","06013","Suburb Large",9999.0,540366.6532528508,"CA",1530
+"95456","Mendocino County","California","CA","06","045","06045","Rural Fringe",45.0,2104.0912139503694,"CA",43
+"95441","Sonoma County","California","CA","06","097","06097","Rural Fringe",1959.0,105654.10462776662,"CA",129
+"95457","Lake County","California","CA","06","033","06033","Town Fringe",1853.0,100148.62508383625,"CA",203
+"95464","Lake County","California","CA","06","033","06033","Rural Fringe",218.0,11657.518443997307,"CA",152
+"95488","Mendocino County","California","CA","06","045","06045","Rural Fringe",127.0,6764.788732394366,"CA",10
+"95442","Sonoma County","California","CA","06","097","06097","Town Fringe",1682.0,90653.09188464115,"CA",512
+"95444","Sonoma County","California","CA","06","097","06097","Rural Fringe",41.0,1988.3031522468143,"CA",94
+"95445","Mendocino County","California","CA","06","045","06045","Rural Fringe",254.0,13785.238095238115,"CA",160
+"95448","Sonoma County","California","CA","06","097","06097","Suburb Large",8065.0,435798.17572099244,"CA",543
+"95692","Yuba County","California","CA","06","115","06115","Town Fringe",1710.0,92259.765258216,"CA",796
+"95697","Yolo County","California","CA","06","113","06113","Town Fringe",108.0,5756.505700871894,"CA",23
+"95701","Placer County","California","CA","06","061","06061","Rural Fringe",30.0,1481.6163648558017,"CA",41
+"95715","Placer County","California","CA","06","061","06061","Rural Fringe",725.0,39121.475519785374,"CA",2
+"95722","Placer County","California","CA","06","061","06061","Town Fringe",1537.0,82986.08316566062,"CA",593
+"95815","Sacramento County","California","CA","06","067","06067","City Large",7480.0,208511.62,"CA",1
+"95823","Sacramento County","California","CA","06","067","06067","Suburb Large",16950.0,709882.92,"CA",1
+"95827","Sacramento County","California","CA","06","067","06067","City Large",5807.0,313666.98859825655,"CA",2
+"95903","Yuba County","California","CA","06","115","06115","Suburb Small",221.0,11773.306505700875,"CA",1
+"95320","San Joaquin County","California","CA","06","077","06077","Town Fringe",4542.0,245300.74446680077,"CA",1307
+"95327","Tuolumne County","California","CA","06","109","06109","Rural Fringe",2440.0,131728.60496311198,"CA",603
+"95329","Tuolumne County","California","CA","06","109","06109","Rural Fringe",826.0,44501.441985244826,"CA",376
+"95333","Merced County","California","CA","06","047","06047","Rural Fringe",1169.0,63174.3192488263,"CA",219
+"95335","Tuolumne County","California","CA","06","109","06109","Rural Fringe",793.0,42923.48759221997,"CA",5
+"95338","Mariposa County","California","CA","06","043","06043","Rural Fringe",3449.0,186319.33601609647,"CA",1052
+"94806","Contra Costa County","California","CA","06","013","06013","Suburb Large",12005.0,648515.2917505027,"CA",1672
+"94923","Sonoma County","California","CA","06","097","06097","Rural Fringe",595.0,32201.998658618373,"CA",264
+"94928","Sonoma County","California","CA","06","097","06097","Suburb Large",6396.0,345579.51710261573,"CA",2693
+"95004","Monterey County","California","CA","06","053","06053","City Small",819.0,44125.35881958416,"CA",337
+"95039","Monterey County","California","CA","06","053","06053","Suburb Midsize",940.0,50730.36887994634,"CA",26
+"94922","Sonoma County","California","CA","06","097","06097","Rural Fringe",61.0,3088.2897384305834,"CA",32
+"94925","Marin County","California","CA","06","041","06041","City Large",2775.0,150058.75251509048,"CA",698
+"94972","Sonoma County","California","CA","06","097","06097","Rural Fringe",89.0,4767.216633132129,"CA",12
+"95450","Sonoma County","California","CA","06","097","06097","Rural Fringe",694.0,37505.077129443336,"CA",54
+"95453","Lake County","California","CA","06","033","06033","Town Fringe",4131.0,223062.06572769943,"CA",954
+"95458","Lake County","California","CA","06","033","06033","Rural Fringe",9.0,260.7511737089201,"CA",210
+"95459","Mendocino County","California","CA","06","045","06045","Rural Fringe",470.0,25548.363514419863,"CA",38
+"95460","Mendocino County","California","CA","06","045","06045","Rural Fringe",1010.0,54450.858484238765,"CA",161
+"95461","Lake County","California","CA","06","033","06033","Rural Fringe",2911.0,157291.7840375587,"CA",271
+"95462","Sonoma County","California","CA","06","097","06097","Rural Fringe",323.0,17457.102615694173,"CA",62
+"95468","Mendocino County","California","CA","06","045","06045","Rural Fringe",189.0,10065.204560697528,"CA",72
+"95470","Mendocino County","California","CA","06","045","06045","Town Fringe",1400.0,75622.904091214,"CA",359
+"95476","Sonoma County","California","CA","06","097","06097","Town Fringe",11060.0,597688.1287726355,"CA",3003
+"95482","Mendocino County","California","CA","06","045","06045","Town Fringe",7112.0,384372.62240107317,"CA",652
+"95485","Lake County","California","CA","06","033","06033","Town Fringe",820.0,44298.58484238766,"CA",154
+"95915","Plumas County","California","CA","06","063","06063","Rural Fringe",53.0,2731.2005365526493,"CA",4
+"95918","Yuba County","California","CA","06","115","06115","Suburb Small",616.0,33244.547283702224,"CA",430
+"95747","Placer County","California","CA","06","061","06061","Suburb Large",15984.0,863760.295103957,"CA",956
+"95776","Yolo County","California","CA","06","113","06113","Town Fringe",6990.0,377733.34674714954,"CA",4279
+"95837","Sacramento County","California","CA","06","067","06067","Rural Fringe",813.0,43975.30516431923,"CA",6
+"95728","Placer County","California","CA","06","061","06061","Rural Fringe",33.0,1655.2984574111342,"CA",16
+"95735","El Dorado County","California","CA","06","017","06017","Town Fringe",366.0,19662.166331321278,"CA",7
+"95746","Placer County","California","CA","06","061","06061","Suburb Large",7180.0,387774.9228705566,"CA",3642
+"95345","Mariposa County","California","CA","06","043","06043","Rural Fringe",108.0,5664.802146210602,"CA",34
+"95348","Merced County","California","CA","06","047","06047","Rural Fringe",5541.0,299307.44466800813,"CA",1680
+"95369","Merced County","California","CA","06","047","06047","Rural Fringe",213.0,11474.111334674719,"CA",43
+"94945","Marin County","California","CA","06","041","06041","Suburb Midsize",5134.0,277445.30516431935,"CA",1482
+"95008","Santa Clara County","California","CA","06","085","06085","City Large",9795.0,529263.990610329,"CA",2602
+"95033","Santa Clara County","California","CA","06","085","06085","Suburb Small",3423.0,184770.55667337347,"CA",1064
+"94903","Marin County","California","CA","06","041","06041","Suburb Midsize",7039.0,380025.935613682,"CA",2094
+"94904","Marin County","California","CA","06","041","06041","Suburb Midsize",3169.0,171149.2756539236,"CA",946
+"94920","Marin County","California","CA","06","041","06041","City Large",3651.0,197383.09859154932,"CA",1208
+"94924","Marin County","California","CA","06","041","06041","Rural Fringe",783.0,42368.631790744475,"CA",133
+"95490","Mendocino County","California","CA","06","045","06045","Town Fringe",5339.0,288277.4916163649,"CA",386
+"95494","Mendocino County","California","CA","06","045","06045","Rural Fringe",603.0,32564.178403755857,"CA",14
+"95501","Humboldt County","California","CA","06","023","06023","Town Fringe",5873.0,317275.868544601,"CA",575
+"95511","Humboldt County","California","CA","06","023","06023","Rural Fringe",17.0,675.7344064386311,"CA",4
+"95514","Humboldt County","California","CA","06","023","06023","Rural Fringe",315.0,16974.5003353454,"CA",3
+"95525","Humboldt County","California","CA","06","023","06023","Rural Fringe",1413.0,76317.63246143523,"CA",102
+"95527","Trinity County","California","CA","06","105","06105","Rural Fringe",26.0,1274.1247484909454,"CA",25
+"95536","Humboldt County","California","CA","06","023","06023","Rural Fringe",987.0,53205.90878604962,"CA",63
+"94505","Contra Costa County","California","CA","06","013","06013","Suburb Small",3231.0,174483.50100603618,"CA",2594
+"94508","Napa County","California","CA","06","055","06055","Town Fringe",262.0,14108.517773306507,"CA",212
+"94931","Sonoma County","California","CA","06","097","06097","Suburb Large",2823.0,152370.3353454059,"CA",508
+"94941","Marin County","California","CA","06","041","06041","City Large",8554.0,462268.20925553323,"CA",2494
+"94946","Marin County","California","CA","06","041","06041","Rural Fringe",966.0,52264.78873239436,"CA",101
+"94947","Marin County","California","CA","06","041","06041","Suburb Midsize",6906.0,373092.09926224017,"CA",1640
+"94951","Sonoma County","California","CA","06","097","06097","Suburb Large",1859.0,100423.73574782038,"CA",474
+"94952","Marin County","California","CA","06","041","06041","Rural Fringe",10602.0,572921.1066398387,"CA",2813
+"94954","Sonoma County","California","CA","06","097","06097","Town Fringe",10621.0,573915.0301810862,"CA",2410
+"94956","Marin County","California","CA","06","041","06041","Rural Fringe",317.0,17066.203890006705,"CA",143
+"94960","Marin County","California","CA","06","041","06041","Suburb Midsize",5121.0,276509.27565392357,"CA",1336
+"94964","Marin County","California","CA","06","041","06041","City Large",431.0,23324.305835010065,"CA",4
+"94965","Marin County","California","CA","06","041","06041","City Large",2740.0,148056.54594232066,"CA",463
+"94970","Marin County","California","CA","06","041","06041","Rural Fringe",419.0,22571.68343393696,"CA",198
+"95002","Santa Clara County","California","CA","06","085","06085","City Midsize",4.0,91.7035546613011,"CA",74
+"95537","Humboldt County","California","CA","06","023","06023","Town Fringe",733.0,39618.437290409114,"CA",2
+"95546","Humboldt County","California","CA","06","023","06023","Rural Fringe",211.0,11406.492287055673,"CA",76
+"95547","Humboldt County","California","CA","06","023","06023","Rural Fringe",596.0,32303.427230046942,"CA",67
+"95618","Yolo County","California","CA","06","113","06113","Suburb Small",5383.0,290954.97652582155,"CA",2479
+"95629","Amador County","California","CA","06","005","06005","Town Fringe",507.0,27309.72501676728,"CA",116
+"94509","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",15856.0,856976.0563380279,"CA",5503
+"94512","Solano County","California","CA","06","095","06095","Rural Fringe",633.0,34194.936284372896,"CA",4
+"94513","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",21408.0,1156684.1247484912,"CA",11287
+"94533","Solano County","California","CA","06","095","06095","City Midsize",15230.0,823046.5057008716,"CA",7201
+"94549","Contra Costa County","California","CA","06","013","06013","Suburb Large",8470.0,457747.38430583506,"CA",3219
+"94550","Alameda County","California","CA","06","001","06001","Suburb Small",14529.0,785179.7048960428,"CA",5694
+"94560","Alameda County","California","CA","06","001","06001","Suburb Large",10632.0,574469.8859825624,"CA",3481
+"95005","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",1770.0,95468.4775318578,"CA",510
+"95010","Santa Cruz County","California","CA","06","087","06087","City Small",2725.0,147246.02951039578,"CA",340
+"95012","Monterey County","California","CA","06","053","06053","Suburb Midsize",2002.0,108138.91348088533,"CA",367
+"95014","Santa Clara County","California","CA","06","085","06085","City Midsize",12821.0,692775.432595573,"CA",3771
+"95018","Santa Cruz County","California","CA","06","087","06087","Rural Fringe",2453.0,132452.50838363508,"CA",353
+"95020","Santa Clara County","California","CA","06","085","06085","Suburb Small",11546.0,623757.9946344735,"CA",6204
+"95030","Santa Clara County","California","CA","06","085","06085","City Large",3009.0,162580.04694835682,"CA",1462
+"95032","Santa Clara County","California","CA","06","085","06085","City Large",7403.0,399953.0315224688,"CA",2268
+"95631","Placer County","California","CA","06","061","06061","Rural Fringe",1846.0,99661.3883299798,"CA",386
+"95634","El Dorado County","California","CA","06","017","06017","Rural Fringe",1725.0,93109.18175720992,"CA",192
+"95573","Humboldt County","California","CA","06","023","06023","Rural Fringe",164.0,8757.72635814891,"CA",81
+"95602","Placer County","California","CA","06","061","06061","Town Fringe",4436.0,239549.3293091884,"CA",2553
+"95620","Solano County","California","CA","06","095","06095","Town Fringe",6239.0,337092.2669349432,"CA",3833
+"95623","El Dorado County","California","CA","06","017","06017","Town Fringe",996.0,53775.12407780014,"CA",625
+"95549","Humboldt County","California","CA","06","023","06023","Rural Fringe",1019.0,54812.5821596244,"CA",67
+"95621","Sacramento County","California","CA","06","067","06067","Suburb Large",10580.0,571777.5855130788,"CA",1
+"95758","Sacramento County","California","CA","06","067","06067","Suburb Large",17741.0,958698.0013413809,"CA",1
+"95765","Placer County","California","CA","06","061","06061","Suburb Large",8762.0,473342.1529175049,"CA",7595
+"94561","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",11391.0,615458.786049631,"CA",6494
+"94546","Alameda County","California","CA","06","001","06001","Suburb Large",11157.0,602783.2595573441,"CA",2829
+"94564","Contra Costa County","California","CA","06","013","06013","Suburb Large",5634.0,304590.61703554663,"CA",1100
+"94511","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",656.0,35468.60496311201,"CA",445
+"94515","Napa County","California","CA","06","055","06055","Town Fringe",2540.0,137103.93695506366,"CA",474
+"94518","Contra Costa County","California","CA","06","013","06013","Suburb Large",7523.0,406086.07645875274,"CA",1909
+"94520","Contra Costa County","California","CA","06","013","06013","Suburb Large",7296.0,394254.419852448,"CA",1110
+"94523","Contra Costa County","California","CA","06","013","06013","Suburb Large",8332.0,450041.93158953707,"CA",2856
+"94525","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",1310.0,70696.82092555336,"CA",207
+"94526","Contra Costa County","California","CA","06","013","06013","Suburb Large",7826.0,422876.7136150235,"CA",3516
+"95551","Humboldt County","California","CA","06","023","06023","Rural Fringe",1966.0,105963.02481555988,"CA",128
+"94531","Contra Costa County","California","CA","06","013","06013","Suburb Midsize",9391.0,507580.167672703,"CA",6932
+"95043","San Benito County","California","CA","06","069","06069","Town Fringe",477.0,26001.79074446681,"CA",9
+"95554","Humboldt County","California","CA","06","023","06023","Rural Fringe",186.0,9881.79745137491,"CA",6
+"95555","Humboldt County","California","CA","06","023","06023","Rural Fringe",320.0,17288.05499664654,"CA",8
+"95556","Humboldt County","California","CA","06","023","06023","Rural Fringe",219.0,11657.518443997307,"CA",43
+"95558","Humboldt County","California","CA","06","023","06023","Rural Fringe",330.0,17842.910798122066,"CA",13
+"95564","Humboldt County","California","CA","06","023","06023","Town Fringe",169.0,8969.852448021466,"CA",11
+"95565","Humboldt County","California","CA","06","023","06023","Rural Fringe",587.0,31816.190476190484,"CA",15
+"95814","Sacramento County","California","CA","06","067","06067","City Large",693.0,20207.539999999994,"CA",2
+"95817","Sacramento County","California","CA","06","067","06067","City Large",4956.0,89303.64,"CA",1
+"96067","Siskiyou County","California","CA","06","093","06093","Suburb Midsize",2911.0,157378.3970489605,"CA",1
+"94502","Alameda County","California","CA","06","001","06001","Suburb Large",4086.0,220803.74245472832,"CA",1
+"96069","Shasta County","California","CA","06","089","06089","Suburb Midsize",224.0,11956.713615023473,"CA",67
+"96075","Tehama County","California","CA","06","103","06103","Rural Fringe",235.0,12713.970489604304,"CA",8
+"95824","Sacramento County","California","CA","06","067","06067","City Large",7764.0,263413.69,"CA",1
+"96076","Shasta County","California","CA","06","089","06089","Rural Fringe",775.0,42006.45204560697,"CA",4
+"96080","Tehama County","California","CA","06","103","06103","Town Fringe",8620.0,465670.053655265,"CA",3207
+"95826","Sacramento County","California","CA","06","067","06067","City Large",9038.0,488391.3346747147,"CA",1
+"95829","Sacramento County","California","CA","06","067","06067","Suburb Large",7367.0,397979.543930248,"CA",1
+"95830","Sacramento County","California","CA","06","067","06067","Suburb Large",1237.0,66754.48021462103,"CA",1
+"96090","Tehama County","California","CA","06","103","06103","Rural Fringe",62.0,3155.9087860496315,"CA",55
+"95831","Sacramento County","California","CA","06","067","06067","City Large",13207.0,661442.95,"CA",22
+"96125","Sierra County","California","CA","06","091","06091","Rural Fringe",242.0,12998.80617035547,"CA",8
+"95834","Sacramento County","California","CA","06","067","06067","Rural Fringe",6287.0,251899.71,"CA",1
+"96137","Plumas County","California","CA","06","063","06063","Rural Fringe",1316.0,70860.77800134139,"CA",90
+"96161","Nevada County","California","CA","06","057","06057","Rural Fringe",16102.0,870086.0160965796,"CA",1
+"95901","Yuba County","California","CA","06","115","06115","Suburb Small",7604.0,410785.21797451377,"CA",3921
+"95912","Colusa County","California","CA","06","011","06011","Rural Fringe",1413.0,76317.63246143523,"CA",518
+"95916","Butte County","California","CA","06","007","06007","Rural Fringe",419.0,22571.68343393696,"CA",62
+"95947","Plumas County","California","CA","06","063","06063","Rural Fringe",503.0,27193.936955063728,"CA",48
+"95971","Plumas County","California","CA","06","063","06063","Rural Fringe",2381.0,128659.76525821586,"CA",143
+"95977","Yuba County","California","CA","06","115","06115","Suburb Small",819.0,43975.761234071106,"CA",228
+"95981","Plumas County","California","CA","06","063","06063","Rural Fringe",239.0,12771.864520456076,"CA",2
+"95960","Nevada County","California","CA","06","057","06057","Rural Fringe",30.0,1481.6163648558017,"CA",46
+"95950","Colusa County","California","CA","06","011","06011","Rural Fringe",33.0,1655.2984574111342,"CA",23
+"95923","Plumas County","California","CA","06","063","06063","Rural Fringe",537.0,28877.95439302481,"CA",2
+"95925","Yuba County","California","CA","06","115","06115","Suburb Small",77.0,4019.2287055667357,"CA",7
+"95926","Butte County","California","CA","06","007","06007","City Small",9783.0,528578.9872568741,"CA",3757
+"95928","Butte County","California","CA","06","007","06007","City Small",10263.0,554576.1435278335,"CA",4087
+"95932","Colusa County","California","CA","06","011","06011","Town Fringe",1961.0,105837.51173708927,"CA",813
+"95938","Butte County","California","CA","06","007","06007","Suburb Small",1190.0,64394.728370221266,"CA",618
+"95939","Glenn County","California","CA","06","021","06021","Rural Fringe",134.0,7252.025486250845,"CA",21
+"95945","Nevada County","California","CA","06","057","06057","Town Fringe",6531.0,353077.4782025486,"CA",1730
+"95946","Nevada County","California","CA","06","057","06057","Suburb Small",2473.0,133576.5794768611,"CA",1407
+"95949","Nevada County","California","CA","06","057","06057","Town Fringe",8856.0,478567.43125419185,"CA",2282
+"95951","Glenn County","California","CA","06","021","06021","Town Fringe",960.0,51907.69953051642,"CA",229
+"95954","Butte County","California","CA","06","007","06007","Town Fringe",2856.0,154444.79543930254,"CA",384
+"95959","Nevada County","California","CA","06","057","06057","Rural Fringe",8139.0,439552.4748490946,"CA",1611
+"95961","Yuba County","California","CA","06","115","06115","Suburb Small",6666.0,360103.01810865174,"CA",5524
+"95965","Butte County","California","CA","06","007","06007","Rural Fringe",6819.0,368421.22065727704,"CA",1684
+"95968","Butte County","California","CA","06","007","06007","Rural Fringe",292.0,15743.910127431245,"CA",86
+"95979","Colusa County","California","CA","06","011","06011","Rural Fringe",581.0,31516.995305164328,"CA",29
+"95983","Plumas County","California","CA","06","063","06063","Rural Fringe",650.0,34981.824279007385,"CA",23
+"95987","Colusa County","California","CA","06","011","06011","Town Fringe",1440.0,77712.17974513746,"CA",587
+"95988","Glenn County","California","CA","06","021","06021","Town Fringe",2442.0,132027.80013413818,"CA",875
+"95993","Sutter County","California","CA","06","101","06101","City Small",9562.0,516613.0046948353,"CA",5196
+"96019","Shasta County","California","CA","06","089","06089","Suburb Midsize",3021.0,163000.12072434614,"CA",9
+"96028","Shasta County","California","CA","06","089","06089","Town Fringe",585.0,31652.233400402416,"CA",80
+"96033","Shasta County","California","CA","06","089","06089","Suburb Midsize",329.0,17857.726358148888,"CA",13
+"96047","Shasta County","California","CA","06","089","06089","Rural Fringe",359.0,19411.140174379605,"CA",53
+"96061","Tehama County","California","CA","06","103","06103","Rural Fringe",213.0,11474.111334674719,"CA",1
+"96073","Shasta County","California","CA","06","089","06089","Suburb Midsize",1239.0,66831.82427900733,"CA",825
+"96056","Lassen County","California","CA","06","035","06035","Rural Fringe",598.0,32395.130784708257,"CA",92
+"96007","Shasta County","California","CA","06","089","06089","Suburb Midsize",6989.0,377530.9456740444,"CA",2017
+"96008","Shasta County","California","CA","06","089","06089","Suburb Midsize",345.0,18614.98323272972,"CA",127
+"96009","Lassen County","California","CA","06","035","06035","Rural Fringe",285.0,15343.74245472837,"CA",6
+"96016","Shasta County","California","CA","06","089","06089","Town Fringe",74.0,3802.468142186451,"CA",16
+"96020","Plumas County","California","CA","06","063","06063","Rural Fringe",1985.0,107289.49698189145,"CA",80
+"96021","Tehama County","California","CA","06","103","06103","Rural Fringe",3238.0,174888.75922199857,"CA",1556
+"96022","Tehama County","California","CA","06","103","06103","Town Fringe",4308.0,232610.85848423868,"CA",1961
+"96035","Tehama County","California","CA","06","103","06103","Rural Fringe",902.0,48622.09926224011,"CA",219
+"96040","Shasta County","California","CA","06","089","06089","Town Fringe",578.0,31415.56673373576,"CA",13
+"96055","Tehama County","California","CA","06","103","06103","Rural Fringe",481.0,26088.859825620384,"CA",364
+"96062","Shasta County","California","CA","06","089","06089","Suburb Midsize",152.0,8130.160965794769,"CA",199
+"92317","San Bernardino County","California","CA","06","071","06071","Rural Fringe",632.0,34194.936284372896,"CA",3
+"92136","San Diego County","California","CA","06","073","06073","City Large",24.0,1673.32,"CA",2
+"95221","Calaveras County","California","CA","06","009","06009","Rural Fringe",396.0,21408.712273641846,"CA",4
