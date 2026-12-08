@@ -67,6 +67,12 @@ To further investigate the socio-demographic characteristics associated with the
 
 ## Figures
 
-Figure 1-5: plotted using `./code/R1_04_plot_figures.ipynb`
+Figures 1-2 and 4-5: plotted using `./code/04_plot_figures.ipynb`
 
-Figure S1-S7: plotted using `./code/R1_03_check_CA_data.ipynb`
+Figure 3: plotted using `./code/04_plot_figure.r`
+
+Figures S1-S7: plotted using `./code/03_check_CA_data.ipynb`
+
+## Table
+
+Table 1: created using `./code/06_regression.r`
